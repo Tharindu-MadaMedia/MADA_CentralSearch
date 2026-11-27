@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mada-central-search-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/madaCentralSearch/MadaCentralSearchWebPart.js",
+          "manifest": "./src/webparts/madaCentralSearch/MadaCentralSearchWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MadaCentralSearchWebPartStrings": "lib/webparts/madaCentralSearch/loc/{locale}.js"
+  }
+}
