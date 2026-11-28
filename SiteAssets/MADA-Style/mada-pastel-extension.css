@@ -1,0 +1,65 @@
+
+/* =============================================================
+   MADA PASTEL UI EXTENSION v1.0 — ADDITIVE ONLY
+   Append after the original mada-theme.css; existing rules untouched.
+   All selectors scoped to .mada-app.
+   ============================================================= */
+
+/* Blue pastel */
+.mada-app .mada-btn-pastel-blue { background: #DDEBFA; color: #244E78; border-color: #B1D1F1; }
+.mada-app .mada-btn-pastel-blue:not(:disabled):hover { background: #C9E0F7; color: #244E78; border-color: #A8C9EB; text-decoration: none; }
+.mada-app .mada-section-blue { background: #F0F6FD; border-color: #A8C9EB; border-left-color: #A8C9EB; }
+.mada-app .mada-section-blue .mada-section-title { color: #244E78; }
+
+/* Green pastel */
+.mada-app .mada-btn-pastel-green { background: #E5F2E8; color: #285D43; border-color: #B9DDC3; }
+.mada-app .mada-btn-pastel-green:not(:disabled):hover { background: #D4EAD9; color: #285D43; border-color: #B3D9BE; text-decoration: none; }
+.mada-app .mada-section-green { background: #F1F8F2; border-color: #B3D9BE; border-left-color: #B3D9BE; }
+.mada-app .mada-section-green .mada-section-title { color: #285D43; }
+
+/* Lavender pastel */
+.mada-app .mada-btn-pastel-lavender { background: #F0E7FA; color: #634184; border-color: #D9C2EF; }
+.mada-app .mada-btn-pastel-lavender:not(:disabled):hover { background: #E6D7F6; color: #634184; border-color: #D2B8E9; text-decoration: none; }
+.mada-app .mada-section-lavender { background: #F7F2FC; border-color: #D2B8E9; border-left-color: #D2B8E9; }
+.mada-app .mada-section-lavender .mada-section-title { color: #634184; }
+
+/* Teal pastel */
+.mada-app .mada-btn-pastel-teal { background: #DDF2F0; color: #21635E; border-color: #B3DED9; }
+.mada-app .mada-btn-pastel-teal:not(:disabled):hover { background: #CBEAE7; color: #21635E; border-color: #B3DCD8; text-decoration: none; }
+.mada-app .mada-section-teal { background: #F0FAF9; border-color: #B3DCD8; border-left-color: #B3DCD8; }
+.mada-app .mada-section-teal .mada-section-title { color: #21635E; }
+
+/* Peach pastel */
+.mada-app .mada-btn-pastel-peach { background: #FCE9DD; color: #805036; border-color: #F2C9B3; }
+.mada-app .mada-btn-pastel-peach:not(:disabled):hover { background: #F9DBCA; color: #805036; border-color: #EBC7B3; text-decoration: none; }
+.mada-app .mada-section-peach { background: #FFF5EF; border-color: #EBC7B3; border-left-color: #EBC7B3; }
+.mada-app .mada-section-peach .mada-section-title { color: #805036; }
+
+/* Rose pastel */
+.mada-app .mada-btn-pastel-rose { background: #F9E5EB; color: #823F59; border-color: #EDBFD0; }
+.mada-app .mada-btn-pastel-rose:not(:disabled):hover { background: #F5D5E0; color: #823F59; border-color: #E8B9C9; text-decoration: none; }
+.mada-app .mada-section-rose { background: #FFF4F7; border-color: #E8B9C9; border-left-color: #E8B9C9; }
+.mada-app .mada-section-rose .mada-section-title { color: #823F59; }
+
+/* Cream pastel */
+.mada-app .mada-btn-pastel-cream { background: #FFF1CC; color: #765A20; border-color: #F4D88E; }
+.mada-app .mada-btn-pastel-cream:not(:disabled):hover { background: #FFE8B1; color: #765A20; border-color: #EAD49C; text-decoration: none; }
+.mada-app .mada-section-cream { background: #FFFAED; border-color: #EAD49C; border-left-color: #EAD49C; }
+.mada-app .mada-section-cream .mada-section-title { color: #765A20; }
+
+/* Slate pastel */
+.mada-app .mada-btn-pastel-slate { background: #E8EEF4; color: #394F65; border-color: #C6D4E1; }
+.mada-app .mada-btn-pastel-slate:not(:disabled):hover { background: #DCE5EE; color: #394F65; border-color: #C2CFDC; text-decoration: none; }
+.mada-app .mada-section-slate { background: #F3F6F9; border-color: #C2CFDC; border-left-color: #C2CFDC; }
+.mada-app .mada-section-slate .mada-section-title { color: #394F65; }
+
+/* Generic section container, composable with the palette variants */
+.mada-app .mada-section { padding: 20px 22px; border: 1px solid var(--mada-border); border-left-width: 4px; border-radius: var(--mada-radius-lg); margin-bottom: 16px; }
+.mada-app .mada-section-title { font-size: 16px; font-weight: 700; margin: 0 0 14px; line-height: 1.35; color: var(--mada-navy); }
+.mada-app .mada-section-subtitle { font-size: 12px; color: var(--mada-muted); margin: -8px 0 16px; }
+.mada-app .mada-section .mada-input, .mada-app .mada-section .mada-select, .mada-app .mada-section .mada-textarea { background: #ffffff; }
+/* Optional compact sections */
+.mada-app .mada-section-compact { padding: 14px 16px; }
+/* Optional subtle separator for content within sections */
+.mada-app .mada-section-rule { border: 0; border-top: 1px solid rgba(23,43,73,.12); margin: 16px 0; }
+@media (max-width: 600px) { .mada-app .mada-section { padding: 16px; } .mada-app .mada-section-compact { padding: 12px; } }

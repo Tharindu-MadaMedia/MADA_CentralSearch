@@ -1,0 +1,135 @@
+/* MADA prototype theme v2.0.4 — OPT-IN COMPANION; publish with the matching application package.
+   Load after mada-theme.css through guarded web-part initialization.
+   Opt in explicitly with class="mada-app mada-letter-theme".
+   No global reset, import, SharePoint chrome override or external asset request. */
+.mada-app.mada-letter-theme {
+  --mada-navy: #123153;
+  --mada-navy-strong: #102846;
+  --mada-blue: #193e79;
+  --mada-blue-hover: #153467;
+  --mada-blue-light: #e9effa;
+  --mada-yellow: #ffdc4b;
+  --mada-yellow-soft: #fff9df;
+  --mada-canvas: #f7f9fc;
+  --mada-surface: #fff;
+  --mada-surface-alt: #f5f5fa;
+  --mada-border: #e5e9f2;
+  --mada-text: #183250;
+  --mada-muted: #697b91;
+  --mada-radius-sm: 7px;
+  --mada-radius: 10px;
+  --mada-radius-lg: 11px;
+  --mada-shadow: 0 2px 8px #122f4a06;
+  --mada-focus: 0 0 0 3px #315ba01c;
+  margin: 0;
+  background: var(--mada-canvas);
+  color: var(--mada-text);
+  font: 14px/1.5 'Segoe UI', Arial, sans-serif;
+}
+.mada-app.mada-letter-theme .mada-shell { max-width: 1280px; margin-inline: auto; padding: 22px 28px 60px; }
+.mada-app.mada-letter-theme .mada-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 22px; }
+.mada-app.mada-letter-theme .mada-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.mada-app.mada-letter-theme .mada-tab { border: 1px solid var(--mada-border); background: #fff; color: var(--mada-navy); border-radius: 8px; padding: 10px 18px; font: inherit; font-weight: 650; cursor: pointer; text-decoration: none; }
+.mada-app.mada-letter-theme .mada-tab[aria-current='page'] { background: var(--mada-yellow); border-color: var(--mada-yellow); }
+.mada-app.mada-letter-theme .mada-page-heading { align-items: center; gap: 15px; margin-bottom: 18px; }
+.mada-app.mada-letter-theme .mada-page-heading h2 { margin: 0; font-size: 23px; }
+.mada-app.mada-letter-theme .mada-subtitle { margin: 4px 0 0; color: var(--mada-muted); }
+.mada-app.mada-letter-theme .mada-btn { border-radius: 8px; padding: 11px 18px; font-weight: 700; }
+.mada-app.mada-letter-theme .mada-btn-primary,
+.mada-app.mada-letter-theme .mada-btn-accent { background: var(--mada-yellow); border-color: #f1c928; color: var(--mada-navy-strong); }
+.mada-app.mada-letter-theme .mada-btn-primary:not(:disabled):hover,
+.mada-app.mada-letter-theme .mada-btn-accent:not(:disabled):hover { background: #f2ce39; border-color: #e5bd20; color: var(--mada-navy-strong); text-decoration: none; }
+.mada-app.mada-letter-theme .mada-btn-secondary { background: #fff; border-color: #ccd7e4; color: var(--mada-navy-strong); }
+.mada-app.mada-letter-theme .mada-btn-ghost { background: transparent; border-color: #d7e0ec; color: var(--mada-navy-strong); }
+.mada-app.mada-letter-theme .mada-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; padding: 16px 0 5px; }
+.mada-app.mada-letter-theme .mada-panel { background: #fff; border: 1px solid var(--mada-border); border-radius: 11px; overflow: hidden; margin-bottom: 18px; }
+.mada-app.mada-letter-theme .mada-panel-header { padding: 17px 19px; border-bottom: 1px solid var(--mada-border); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mada-app.mada-letter-theme .mada-panel-title { margin: 0; font-size: 15px; color: var(--mada-blue); }
+.mada-app.mada-letter-theme .mada-panel-body { padding: 19px; }
+.mada-app.mada-letter-theme .mada-overview-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 18px; }
+.mada-app.mada-letter-theme .mada-overview-main,
+.mada-app.mada-letter-theme .mada-overview-aside { min-width: 0; }
+.mada-app.mada-letter-theme .mada-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+.mada-app.mada-letter-theme .mada-stat { padding: 18px 20px; border-radius: 10px; background: #fff; border: 1px solid var(--mada-border); box-shadow: var(--mada-shadow); }
+.mada-app.mada-letter-theme .mada-stat-label { color: inherit; font-size: 12px; font-weight: 600; }
+.mada-app.mada-letter-theme .mada-stat-value { color: inherit; font-size: 31px; line-height: 1.3; margin-top: 9px; }
+.mada-app.mada-letter-theme .mada-stat-navy { background: var(--mada-navy); color: #fff; }
+.mada-app.mada-letter-theme .mada-stat-yellow { background: var(--mada-yellow); color: var(--mada-navy-strong); }
+.mada-app.mada-letter-theme .mada-quick-list { display: grid; gap: 10px; }
+.mada-app.mada-letter-theme .mada-quick-item { border: 1px solid var(--mada-border); background: var(--mada-surface-alt); padding: 14px; border-radius: 9px; }
+.mada-app.mada-letter-theme .mada-form-section { border: 1px solid var(--mada-border); border-radius: 10px; overflow: hidden; background: #fff; margin-bottom: 18px; }
+.mada-app.mada-letter-theme .mada-form-section-header { padding: 14px 19px; background: var(--mada-surface-alt); display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--mada-border); color: var(--mada-blue); }
+.mada-app.mada-letter-theme .mada-form-section-title { font: inherit; font-weight: 700; margin: 0; }
+.mada-app.mada-letter-theme .mada-section-number { display: grid; place-items: center; flex: none; width: 25px; height: 25px; background: var(--mada-blue); color: #fff; border-radius: 6px; font-size: 12px; }
+.mada-app.mada-letter-theme .mada-form-section-body { padding: 20px; }
+.mada-app.mada-letter-theme .mada-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px 20px; }
+.mada-app.mada-letter-theme .mada-field-full { grid-column: 1 / -1; }
+.mada-app.mada-letter-theme .mada-label { font-size: 12px; font-weight: 650; color: var(--mada-blue); }
+.mada-app.mada-letter-theme .mada-input,
+.mada-app.mada-letter-theme .mada-select,
+.mada-app.mada-letter-theme .mada-textarea { border: 1px solid #d8e0eb; border-radius: 7px; padding: 10px 12px; color: var(--mada-text); background: #fff; }
+.mada-app.mada-letter-theme .mada-input:focus,
+.mada-app.mada-letter-theme .mada-select:focus,
+.mada-app.mada-letter-theme .mada-textarea:focus { border-color: #315ba0; box-shadow: var(--mada-focus); }
+.mada-app.mada-letter-theme .mada-help { font-size: 11px; color: var(--mada-muted); }
+.mada-app.mada-letter-theme .mada-upload-zone { border: 1px dashed #aabbd1; border-radius: 9px; background: #fbfcff; padding: 20px; }
+.mada-app.mada-letter-theme .mada-upload-zone input[type='file'] { border: 0; padding: 0; background: none; }
+.mada-app.mada-letter-theme .mada-table { width: 100%; border-collapse: collapse; text-align: start; }
+.mada-app.mada-letter-theme .mada-table th { background: #f5f7fc; color: #536b88; font-size: 11px; text-transform: uppercase; letter-spacing: .35px; }
+.mada-app.mada-letter-theme .mada-table th,
+.mada-app.mada-letter-theme .mada-table td { padding: 13px 12px; border-bottom: 1px solid #edf0f5; }
+.mada-app.mada-letter-theme .mada-table td { font-size: 12px; }
+.mada-app.mada-letter-theme .mada-badge { display: inline-block; padding: 4px 9px; border-radius: 20px; font-weight: 650; font-size: 11px; white-space: nowrap; }
+.mada-app.mada-letter-theme .mada-badge-info { background: #e9effa; color: #21467b; }
+.mada-app.mada-letter-theme .mada-badge-warning { background: #fff0d5; color: #8b5a04; }
+.mada-app.mada-letter-theme .mada-badge-success { background: #e4f5ea; color: #1d7146; }
+.mada-app.mada-letter-theme .mada-badge-danger { background: #fde9e8; color: #a53d37; }
+@media (max-width: 900px) {
+  .mada-app.mada-letter-theme .mada-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mada-app.mada-letter-theme .mada-overview-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .mada-app.mada-letter-theme .mada-shell { padding: 18px 13px; }
+  .mada-app.mada-letter-theme .mada-stats { gap: 8px; }
+  .mada-app.mada-letter-theme .mada-stat { padding: 13px; }
+  .mada-app.mada-letter-theme .mada-stat-value { font-size: 25px; }
+  .mada-app.mada-letter-theme .mada-form-grid { grid-template-columns: minmax(0, 1fr); }
+  .mada-app.mada-letter-theme .mada-form-section-body { padding: 15px; }
+  .mada-app.mada-letter-theme .mada-page-heading h2 { font-size: 20px; }
+  .mada-app.mada-letter-theme .mada-actions .mada-btn { flex: 1 1 auto; }
+}
+/* Prototype Home integration: preserve existing semantic stat wrappers and long live values. */
+.mada-app.mada-letter-theme .mada-stats > .mada-col-3 { grid-column: auto; min-width: 0; }
+.mada-app.mada-letter-theme .mada-cell-meta { font-size: 11px; color: var(--mada-muted); margin-top: 5px; overflow-wrap: anywhere; }
+.mada-app.mada-letter-theme .mada-status-stack { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+.mada-app.mada-letter-theme .mada-quick-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mada-app.mada-letter-theme .mada-quick-value { font-size: 20px; font-weight: 700; color: var(--mada-blue); }
+.mada-app.mada-letter-theme .mada-table td { vertical-align: top; overflow-wrap: anywhere; }
+.mada-app.mada-letter-theme .mada-table-wrap { border: 0; border-radius: 0; }
+
+/* Preserve the established base-theme document-content tokens inside themed chrome.
+   No font-size, line-height, A4 geometry, table or paragraph rules are overridden. */
+.mada-app.mada-letter-theme .mada-document-content {
+  --mada-text: #172b49;
+  --mada-navy: #071f51;
+  --mada-blue: #1155ee;
+  --mada-border: #dce4f0;
+  color: var(--mada-text);
+}
+
+/* Sidebar action fields remain readable at the reviewed 2:1 desktop layout. */
+.mada-app.mada-letter-theme .mada-overview-aside .mada-grid { grid-template-columns: minmax(0, 1fr); }
+.mada-app.mada-letter-theme .mada-overview-aside .mada-grid > * { grid-column: 1 / -1; min-width: 0; }
+.mada-app.mada-letter-theme .mada-panel-body { overflow-wrap: anywhere; }
+
+/* Theme-consistent secondary and document action variants. */
+.mada-app.mada-letter-theme .mada-btn-secondary { background: var(--mada-blue-light); color: var(--mada-navy-strong); border-color: var(--mada-border); }
+.mada-app.mada-letter-theme .mada-btn-secondary:not(:disabled):hover { background: var(--mada-surface-alt); }
+.mada-app.mada-letter-theme .mada-btn-navy { background: var(--mada-navy); color: var(--mada-white); border-color: var(--mada-navy); }
+.mada-app.mada-letter-theme .mada-btn-navy:not(:disabled):hover { background: var(--mada-navy-strong); border-color: var(--mada-navy-strong); color: var(--mada-white); }
+.mada-app.mada-letter-theme .mada-btn.mada-btn-compact { min-height: 28px; padding: 4px 8px; font-size: 12px; line-height: 1.2; white-space: nowrap; }
+
+/* Opt-in records grid only; document and configuration tables remain unchanged. */
+.mada-app.mada-letter-theme .mada-request-table > thead > tr > th { background: var(--mada-navy); color: var(--mada-white); border-bottom: 3px solid var(--mada-yellow); }
+.mada-app.mada-letter-theme .mada-request-table > tbody > tr:nth-child(odd) > td { background: var(--mada-white); }
+.mada-app.mada-letter-theme .mada-request-table > tbody > tr:nth-child(even) > td { background: var(--mada-blue-light); }

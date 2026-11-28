@@ -9,10 +9,19 @@
           "manifest": "./src/webparts/madaCentralSearch/MadaCentralSearchWebPart.manifest.json"
         }
       ]
+    },
+    "communication-search-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/communicationSearch/CommunicationSearchWebPart.js",
+          "manifest": "./src/webparts/communicationSearch/CommunicationSearchWebPart.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
-    "MadaCentralSearchWebPartStrings": "lib/webparts/madaCentralSearch/loc/{locale}.js"
+    "MadaCentralSearchWebPartStrings": "lib/webparts/madaCentralSearch/loc/{locale}.js",
+    "CommunicationSearchWebPartStrings": "lib/webparts/communicationSearch/loc/{locale}.js"
   }
 }
