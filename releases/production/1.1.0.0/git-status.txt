@@ -1,0 +1,36 @@
+ M CHANGELOG.md
+ M SiteAssets/MADA-Style/mada-search.css
+ M config/package-solution.json
+ M config/release-version.json
+ M doc/CENTRAL_SEARCH_ARCHITECTURE.html
+ M doc/DEV_DEPLOYMENT_CHECKLIST.md
+ M doc/Functions/index.html
+ M doc/IMPLEMENTATION_HANDOVER.md
+ M doc/PHASE1_ACTIVITY_TRACKER.md
+ M doc/SOLUTION_VERSION_HISTORY.md
+ M src/webparts/communicationSearch/components/CommunicationSearch.tsx
+ M src/webparts/madaCentralSearch/MadaCentralSearchWebPart.ts
+ M src/webparts/madaCentralSearch/components/IMadaCentralSearchProps.ts
+ M src/webparts/madaCentralSearch/components/MadaCentralSearch.tsx
+ M tests/communication-ui.test.cjs
+?? artifacts/local-builds/1.0.0.4/SHA256.txt
+?? artifacts/local-builds/1.0.0.5-home-navigation/SHA256.txt
+?? artifacts/local-builds/1.0.0.5-investor-observed/SHA256.txt
+?? artifacts/local-builds/1.0.0.5/SHA256.txt
+?? artifacts/production-staging/1.1.0.0/package-solution.dev.json
+?? doc/Functions/GlobalSearch.html
+?? doc/GlobalSearch/GlobalSearch-Configuration-Reference.md
+?? doc/GlobalSearch/GlobalSearch-Phase2A-Architecture.html
+?? doc/GlobalSearch/GlobalSearch-Phase2A-Implementation-Plan.md
+?? doc/GlobalSearch/GlobalSearch-Phase2A-Test-Plan.md
+?? doc/GlobalSearch/GlobalSearch-UI-Mockup.html
+?? "doc/GlobalSearch/Prod build v1.md"
+?? doc/GlobalSearch/Prod-Baslineprep.md
+?? doc/GlobalSearch/Prodbuild-Prep-Review.md
+?? "doc/Prompts/Phase2-GlobalSearch/01-Configuration-Driven Global Search.md"
+?? "doc/Prompts/Phase2-GlobalSearch/02-MADA_CentralSearch \342\200\223 Phase 2A Implementation Review and Test Completion.md"
+?? src/webparts/madaCentralSearch/GlobalSearchService.ts
+?? src/webparts/shared/HomeNavigation.tsx
+?? tests/global-search.test.cjs
+?? tests/global-ui.test.cjs
+?? tests/home-navigation.test.cjs

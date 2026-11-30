@@ -1,0 +1,22 @@
+{
+  "version": "1.1.0.0",
+  "applicationVersion": "0.0.1",
+  "sourceHead": "4eae38eee2040323187ec0a6d54908f5e0935bf5",
+  "source": "Uncommitted reviewed working tree; see source-sha256.json and git-status.txt",
+  "package": "mada-central-search.sppkg",
+  "sha256": "8170dc1e68144b870a4899bce4269c239caa0e794b3442a73088b45d53a2a012",
+  "stylesheet": "mada-search.css",
+  "stylesheetSha256": "89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e",
+  "lockfileSha256": "e4714355b5d947270244ffb7d392fcc222e128381a9722ddc4d9340c25cc7c77",
+  "node": "22.23.4",
+  "npm": "10.9.9",
+  "spfx": "1.23.2",
+  "typescript": "5.8.3",
+  "heft": "1.2.17",
+  "webpack": "5.105.4",
+  "madaCommon": "2.0.0",
+  "dependencyException": "Owner accepted existing installation for this build; no formal IT approval or complete dependency integrity verification claimed.",
+  "tests": "86 application tests passed; 39 Global service tests repeated in UTC, Asia/Dubai, America/New_York; package fixtures, TypeScript, ESLint, preflight and postflight passed; Heft Jest found zero tests.",
+  "deployment": "Not deployed",
+  "globalSearch": "Disabled pending production indexing and validation"
+}

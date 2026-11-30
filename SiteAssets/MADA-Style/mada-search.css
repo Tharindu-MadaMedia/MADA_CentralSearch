@@ -11,6 +11,7 @@
 .mada-app.mada-search .search-clear { border:0; background:transparent; color:var(--mada-muted); font-size:22px; cursor:pointer; padding:2px 8px; }
 .mada-app.mada-search .search-submit { flex:none; }
 .mada-app.mada-search .search-options { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 20px; margin:10px 4px 22px; }
+.mada-app.mada-search .search-options[aria-label="Search category"] { justify-content:flex-start; }
 .mada-app.mada-search .search-mode { display:flex; flex-wrap:wrap; gap:18px; border:0; margin:0; padding:0; }
 .mada-app.mada-search .search-mode label { display:flex; align-items:center; gap:6px; }
 .mada-app.mada-search .search-layout { display:grid; grid-template-columns:minmax(220px,260px) minmax(0,1fr); gap:24px; align-items:start; }

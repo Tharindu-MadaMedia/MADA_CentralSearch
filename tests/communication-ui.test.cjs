@@ -9,7 +9,7 @@ let response={results:[],totalRows:0,rowCount:0,refiners:[],startRow:0,isPartial
 const service={loadConfiguration:async()=>config,listInvestors:async()=>[{id:1,name:'Example',status:'New'},{id:2,name:'Other',status:'Registered'}],getInvestor:async()=>undefined,isInvestorAmbiguous:async()=>false,libraryUrl:async()=>'https://example.test/sites/test/library',searchCommunications:async()=>response};
 function load(file,mocks){const js=ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.React,target:ts.ScriptTarget.ES2018}}).outputText;const out={};vm.runInNewContext(js,{exports:out,require:n=>mocks[n]||require(n),window,document,URL,URLSearchParams,Intl,Date,Error,Array,Number,String,Promise});return out}
 const state=load('src/webparts/communicationSearch/SearchState.ts',{});
-const component=load('src/webparts/communicationSearch/components/CommunicationSearch.tsx',{'../CommunicationService':service,'../SearchState':state}).default;
+const component=load('src/webparts/communicationSearch/components/CommunicationSearch.tsx',{'../CommunicationService':service,'../SearchState':state,'../../shared/HomeNavigation':{default:()=>null}}).default;
 const root=document.getElementById('root'); const props={client:{},webUrl:'https://example.test/sites/test',themeUnavailable:false};
 const flush=()=>new Promise(resolve=>setTimeout(resolve,0));
 test('renders both investor statuses and successful empty result',async()=>{

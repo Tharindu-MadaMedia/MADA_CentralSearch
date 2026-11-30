@@ -1,0 +1,23 @@
+{
+  "version": "1.2.0.0",
+  "applicationVersion": "0.0.1",
+  "developmentVersion": "1.0.0.6",
+  "sourceHead": "4eae38eee2040323187ec0a6d54908f5e0935bf5",
+  "source": "Reviewed uncommitted working tree; see source-sha256.json and git-status.txt. Both JS bundles byte-identical to archived DEV 1.0.0.6.",
+  "package": "mada-central-search.sppkg",
+  "sha256": "24c9ba5afb80dd0d685668aee29730df5016d89170f21248308d6fd45f17a17c",
+  "stylesheet": "mada-search.css",
+  "stylesheetSha256": "89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e",
+  "node": "22.23.4",
+  "npm": "10.9.9",
+  "spfx": "1.23.2",
+  "typescript": "5.8.3",
+  "heft": "1.2.17",
+  "madaCommon": "2.1.0",
+  "dependencyException": "Owner accepted existing installation for this release; no formal IT approval or complete independent integrity verification claimed.",
+  "tests": "92 application tests, TypeScript, ESLint, package fixtures, preflight and postflight passed; Heft Jest found zero tests.",
+  "deployment": "Not deployed",
+  "knownLimitation": "GS-02 date policy remains deferred",
+  "devBaselineRecordedSha256": "3ebf6dec34a8965054b8c610dfee472dbb1ec15e0e92246d8669a874f7a71ce6",
+  "devWorkingObservedSha256": "bd4274fd6c79335b022ed9c909fa783d2e6ec8e54f80029914c71b15dee1c2ae"
+}

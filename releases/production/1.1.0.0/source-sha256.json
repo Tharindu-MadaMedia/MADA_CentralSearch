@@ -1,0 +1,194 @@
+[
+  {
+    "path": "src\\AGENTS.md",
+    "sha256": "b6cfd83233307b5d0ef3110aa82b6e6e6d7248107a50679a667b7bea5b4e681c"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\CommunicationSearchWebPart.manifest.json",
+    "sha256": "429cfd9e1f4a03ef1dd1fca616a5658f58a0ce754f1f55465b7fd311447dfd27"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\CommunicationSearchWebPart.ts",
+    "sha256": "bdc0ebd4c20eabdd0ea2467773d40582df30189e50eaf25cd073b864e12d6025"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\CommunicationService.ts",
+    "sha256": "d2ba7ac1d259066ce0f90cae717d5980d32bbd4f373159937aeff6f8318ff72f"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\SearchState.ts",
+    "sha256": "f235eda8dac39242b2887478065c534693f82cb9b8a64940f67a9fa538064db7"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\assets\\welcome-dark.png",
+    "sha256": "207d782f7c89ddf7f8939716437cc38509b9d1cca5e0cd5066fde76f7b1f8328"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\assets\\welcome-light.png",
+    "sha256": "54e9c2d0563d859f1e9514d65509f96d460595c9c75f659cb956c4f5b4affdf1"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\components\\CommunicationSearch.module.scss",
+    "sha256": "35d8b925d5af7a209167b52baf3e2ab2fe30cb54c1093d42d7832010fd342499"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\components\\CommunicationSearch.tsx",
+    "sha256": "2c7e1def86861c65f25ae5232b62d09ccfc1d560dbe6a4b5d8c341767435bf41"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\components\\ICommunicationSearchProps.ts",
+    "sha256": "1e94c0253a6fe54137fe4b0b9293ab8914104cfe37e54dd27d86a4535a9bf945"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\loc\\en-us.js",
+    "sha256": "74bc8580104a997ba07f0d7b58c89193f513a9c96e7c1c1f7b1c22b448e9a930"
+  },
+  {
+    "path": "src\\webparts\\communicationSearch\\loc\\mystrings.d.ts",
+    "sha256": "b7f60097474cce1e763ab85a19b8941b60ddca1a6f36ab45447a5ce3c3ae9bf1"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\GlobalSearchService.ts",
+    "sha256": "5bbdf9f3b78961f731cdcdadbfecf4344fdc6af6a76167c5fd667d84be8242d7"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\MadaCentralSearchWebPart.manifest.json",
+    "sha256": "badaa1c7ba3557648bf18999cc7ebf2de5fb6c3b27cc20f8b9641b0caf009e87"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\MadaCentralSearchWebPart.ts",
+    "sha256": "94a394899622b035091aeb0eed97bc91dfa28013217c5562acd5cd67c06d0b46"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\assets\\welcome-dark.png",
+    "sha256": "207d782f7c89ddf7f8939716437cc38509b9d1cca5e0cd5066fde76f7b1f8328"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\assets\\welcome-light.png",
+    "sha256": "54e9c2d0563d859f1e9514d65509f96d460595c9c75f659cb956c4f5b4affdf1"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\components\\IMadaCentralSearchProps.ts",
+    "sha256": "0340942d2953c3829fc4be4165be1e9a08a6779f418d141accc47fdaaeb16616"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\components\\MadaCentralSearch.module.scss",
+    "sha256": "4647983a88ce7c9667e423394a96642df1686a99f76e558afcf1130c2bee9603"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\components\\MadaCentralSearch.tsx",
+    "sha256": "a2ebfdcaae40aa8439103e004ece9c70421fa54cd0a6407067d49a08e7688aaf"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\loc\\en-us.js",
+    "sha256": "74bc8580104a997ba07f0d7b58c89193f513a9c96e7c1c1f7b1c22b448e9a930"
+  },
+  {
+    "path": "src\\webparts\\madaCentralSearch\\loc\\mystrings.d.ts",
+    "sha256": "b5d8325e2c2f31f4f5e293f8f4e565773bf34627c7e4c21ae8f6cf5ef2bd04e4"
+  },
+  {
+    "path": "src\\webparts\\shared\\HomeNavigation.tsx",
+    "sha256": "a2f2de8e9030806209fc99a7455281fdb89d66e7f4450b4d0b57f04050f8f0db"
+  },
+  {
+    "path": "tests\\communication-search.test.cjs",
+    "sha256": "337de42710bd72f1eac1b2805030af792c3ef038db61a87f9f10ae0d6830bd41"
+  },
+  {
+    "path": "tests\\communication-ui.test.cjs",
+    "sha256": "0026331dcfd19f28e1848241e7ae9e189c7205cdfb41400534b2bff82e3d3d33"
+  },
+  {
+    "path": "tests\\global-search.test.cjs",
+    "sha256": "2b6714eeb0d009a397f77f941d1a020e7063a3fcb57320aa3b18e3cc8affefab"
+  },
+  {
+    "path": "tests\\global-ui.test.cjs",
+    "sha256": "112c1efc09769aeaa6fb7efd75788aecaf1bfd89ff688ffbea5b1d16404c49ff"
+  },
+  {
+    "path": "tests\\home-navigation.test.cjs",
+    "sha256": "08f9d196237e47b47d99c9f26f14bce0603f4e6b123a895c526d894a48fe018e"
+  },
+  {
+    "path": "tests\\package-validation.test.cjs",
+    "sha256": "0bb0e765acc42e13d36de3b5cbc6644623a00628bea175bef241d50e4d0de660"
+  },
+  {
+    "path": "config\\config.json",
+    "sha256": "aeb87df0fa76d310a3f2dc9ea6abfa344c61bf3a6d3c9fccc3772634370dd1ce"
+  },
+  {
+    "path": "config\\deploy-azure-storage.json",
+    "sha256": "998773ac74fa2243ac3f2b1c745c92e5c33eb890872ce1049a4bc0b0b3cd95c5"
+  },
+  {
+    "path": "config\\package-solution.json",
+    "sha256": "7899755590f968304fa2bc05f55f4b7b6ebf236c22633f45139856f4f93bdbbd"
+  },
+  {
+    "path": "config\\release-version.json",
+    "sha256": "003f688b31a96e4f004a67b3f24ab7534ca9017b51bc91b55cbf5f01ffe50c08"
+  },
+  {
+    "path": "config\\rig.json",
+    "sha256": "ed609a41f01fc36b24079077768f8e9a522e284caa005d7aaf5fcfbec8e7053e"
+  },
+  {
+    "path": "config\\sass.json",
+    "sha256": "64b48cf0238cf898bdc677c573430af554b4a30c6fc98b6b854ad7b911cda94c"
+  },
+  {
+    "path": "config\\serve.json",
+    "sha256": "a021cfaff1b3d8e55088e05939e2e28fa0a7c6de8165f4f0e5c6af4b1eeded39"
+  },
+  {
+    "path": "config\\typescript.json",
+    "sha256": "4dec8e606bede1512a3daf6c683bd61dec30f813fa3f3e7ee58196b5f1d24701"
+  },
+  {
+    "path": "config\\write-manifests.json",
+    "sha256": "14e76036f69ab83c7f9963fe3f4bf48bae9fd5b28f732052195bc040c8d935ae"
+  },
+  {
+    "path": "scripts\\build-package.cjs",
+    "sha256": "601bd6620b3ee38ec21a765256ae780a6fb3e54b6b27504615fb6e0519d5f74f"
+  },
+  {
+    "path": "scripts\\package-validation.cjs",
+    "sha256": "cfd01756ac06a10cf42901a0301e423c3c8eca9d27b85d155529e159a484e2ae"
+  },
+  {
+    "path": "SiteAssets\\MADA-Style\\mada-letter-theme.css",
+    "sha256": "865500b8afd5a738105e5800cc0c8f8fcd94107c0fab8d3c64266661712db9ee"
+  },
+  {
+    "path": "SiteAssets\\MADA-Style\\mada-pastel-extension.css",
+    "sha256": "4f51a3de14baeab3fc6778ba94f27334d1c1a1b339441163b13635639a2a8694"
+  },
+  {
+    "path": "SiteAssets\\MADA-Style\\mada-search.css",
+    "sha256": "89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e"
+  },
+  {
+    "path": "SiteAssets\\MADA-Style\\MADA-Theme-Usage.md",
+    "sha256": "f32eb241c87030ba6831095a8ccd2d68c13dd4d78b27ff9924fb5496c7f9611a"
+  },
+  {
+    "path": "SiteAssets\\MADA-Style\\mada-theme.css",
+    "sha256": "c91689abff2d83a2d5bda922a668fa28664e766e6d283adff8d3e2f0148dd096"
+  },
+  {
+    "path": "package.json",
+    "sha256": "1d3573a9394e8a3accd5c85c181fbf102b40ba6dc9d6a71592504cdb54fc32f8"
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "e4714355b5d947270244ffb7d392fcc222e128381a9722ddc4d9340c25cc7c77"
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "90060164791ce4e28c82dd2372f135d534715bd9dee861932726712826a4cea8"
+  }
+]

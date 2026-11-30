@@ -1,19 +1,19 @@
 {
-  "developmentVersion": "1.0.0.4",
-  "developmentVersionEvidence": "Successful local build and package validation on 2026-11-28 09:53 +04:00",
-  "productionVersion": null,
-  "productionHistoryStatus": "unknown",
-  "lastProductionSourceVersion": null,
-  "lastProductionReleaseDate": null,
+  "developmentVersion": "1.0.0.6",
+  "developmentVersionEvidence": "Successful local DEV build and package validation on 2026-11-30 13:12 +04:00",
+  "productionVersion": "1.2.0.0",
+  "productionHistoryStatus": "1.2.0.0 package generated; deployment not confirmed",
+  "lastProductionSourceVersion": "1.0.0.6",
+  "lastProductionReleaseDate": "2026-11-30",
   "deployedVersion": null,
   "deploymentStatus": "unknown",
   "lastDevelopmentBuild": {
-    "version": "1.0.0.4",
+    "version": "1.0.0.6",
     "packageVersion": "0.0.1",
-    "commonVersion": "2.0.0",
+    "commonVersion": "2.1.0",
     "packageFileName": "mada-central-search.sppkg",
-    "sha256": "6643e901ec4c3bc9503648343859beda2c9b86422c5143c6d9cfc701a0174ee7",
-    "builtAt": "2026-11-28 09:53 +04:00",
+    "sha256": "3ebf6dec34a8965054b8c610dfee472dbb1ec15e0e92246d8669a874f7a71ce6",
+    "builtAt": "2026-11-30 13:12 +04:00",
     "deploymentStatus": "not deployed"
   }
 }

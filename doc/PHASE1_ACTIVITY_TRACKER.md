@@ -1,5 +1,33 @@
 # Phase 1 activity tracker
 
+## Phase 2A Global Search source
+
+Owner reports DEV 1.0.0.6 functional testing passed. Production package 1.2.0.0 generated and validated; no deployment performed. GS-02 remains deferred and restricted-user, performance and other unverified acceptance remain open. See [release history](SOLUTION_VERSION_HISTORY.md).
+
+DEV package 1.0.0.6 generated and validated on 2026-11-30, including GS-01, GS-03, GS-04 and GS-05. 92 application tests passed; GS-02 and live DEV acceptance remain pending. See [version history](SOLUTION_VERSION_HISTORY.md) and [DEV configuration candidates](GlobalSearch/GlobalSearch-DEV-Repository-Configuration.md).
+
+Post-production source uses MADA_Common 2.1.0; enhanced keyword, investor selection, native investor refiner and repository counts are implemented for local testing. GS-02 remains blocked by unverified historical date storage and DEV daylight-saving conventions. No package or live acceptance for these changes.
+
+The specific Communication Search test's expected shared package version was updated from 2.0.0 to 2.1.0 without weakening its query assertions. Local verification: 41 Global service, 12 Global UI, 27 Communication service, 10 Communication UI and 2 Home tests passed; package fixtures, TypeScript and ESLint passed. No SPFx package was generated.
+
+Post-production evidence and proposed GS-01–GS-04 implementation sequence are recorded in [the enhancement assessment](GlobalSearch/GlobalSearch-PostProduction-Enhancement-Assessment.md). This is an assessment only; no enhancement implementation or live acceptance is claimed.
+
+First production package 1.1.0.0 built and validated on 2026-11-30 under the owner-accepted build-environment exception. No deployment or Global Search enablement; live acceptance remains pending. See [version history](SOLUTION_VERSION_HISTORY.md).
+
+Owner-authorized same-version 1.0.0.5 local rebuild adds Home navigation to both web parts from `APPHUB / Hub.Landingpage.Url`; 85 application tests and build validation passed. Verify navigation and same-version update behavior in DEV.
+
+Local DEV build 1.0.0.5 completed on 2026-11-28, with 83 application tests and package, TypeScript and ESLint validation passing. See [version history](SOLUTION_VERSION_HISTORY.md) for artifact hashes and retained 1.0.0.4 package. Deployment, live acceptance and production approval remain pending.
+
+Administrator pre-build verification: both repository Investor lookup fields target `Title` in master list `14b7b3ff-74d7-4972-a954-c6ebe94564df`; the Letter application route was directly tested with `letterId=47`; and the Letter filters were corrected while retaining property mappings. Configuration value, navigation from Global Search, restricted access and live acceptance remain pending. All three business dates are Date Only; live source-to-index and boundary verification remain pending.
+
+At the owner's request, Phase 2A source is implemented in the existing madaCentralSearch web part. Configuration-driven Communications and Letters branches use MADA_Common 2.0.0 and the existing theme; see [implementation plan](GlobalSearch/GlobalSearch-Phase2A-Implementation-Plan.md) and [test plan](GlobalSearch/GlobalSearch-Phase2A-Test-Plan.md). Nine Global Search tests, 37 Communication Search tests, package-validation fixtures, TypeScript and ESLint passed offline. No new package, deployment or live acceptance is claimed. Communication Search V1 remains independently functional. Separate-repository security trimming, local date semantics, current Letter configuration and person identity ambiguity need DEV review.
+
+Phase 2A review (historical status before the confirmation below): the administrator reported `Search.Global.Repository.LETTER` filters were corrected, retaining the future mappings. Source review tightened configured URL resolution, document library containment, result DocId and totals, stale initialization handling and safe logging. Letter/mixed searches no longer request highlights to reduce guideline exposure. At that time the `Investor-Communications.EmailDate` format and the indexed representation of Letter Date Only values had not been verified. See the test plan for the administrator checklist and remaining tests.
+
+Subsequent administrator confirmation identifies Communications `EmailDate` as Date Only; Letter `ReceviedDate` and `DueDate` are Date Only per schema exports. Global Search keeps unshifted calendar boundaries and displays indexed calendar dates without timezone conversion. Source-to-index date comparison and DEV boundary checks remain outstanding. Earlier review checks and the then-open date-format blocker are historical; see the test plan for current verification and readiness.
+
+Date policy verification: 39 Global service tests passed in UTC, Asia/Dubai and America/New_York; 7 Global UI tests, 27 Communication service tests, 10 Communication UI tests, package-validation fixtures, TypeScript and ESLint passed. Recommendation: ready for a separately authorized DEV build with documented acceptance items; no package, version change or deployment was performed in this step.
+
 ## Communication Search V1 DEV milestone
 
 The owner reports that solution 1.0.0.4 was successfully deployed to SharePoint DEV and that the supplied search scenarios work as expected. Application version: 0.0.1; MADA_Common: 2.0.0. Communication Search functional development is complete and its V1 scope is frozen. Future work is limited to identified defects or separately approved enhancements. Preserve the implementation as the working reference for the upcoming Global Search phase.

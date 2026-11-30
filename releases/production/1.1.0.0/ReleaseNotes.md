@@ -1,0 +1,7 @@
+# MADA Central Search 1.1.0.0 production package
+
+First production package; Global Search Phase 2A and standalone Communication Search, including Home navigation and the investor dropdown. Application 0.0.1; mada-common 2.0.0. Not deployed. See release-manifest.json, source-sha256.json and git-status.txt for build evidence.
+
+Owner accepted the existing node_modules installation for this build. This is not formal IT approval, and complete dependency integrity was not independently verified. The historical quarantine and reproducible installation requirement remain open where organizational policy requires them. The prior working package and earlier 1.0.0.5 archive have been preserved separately; regeneration provenance remains unknown.
+
+The owner manually uploads mada-search.css alongside the required existing mada-theme.css and mada-pastel-extension.css in the production site's SiteAssets/MADA-Style, verifies asset and configuration access, then uploads the canonical package to the ComOps site collection App Catalog and validates standalone Communication Search. Leave Search.Global.Enabled False until reindexing, populated managed-property checks and live functional validation are complete. Complete restricted-user security trimming, separate-repository exclusion, privacy, date boundaries, logging, navigation, responsiveness and accessibility acceptance before business release. Preserve previous catalog artifacts and record the deployment; follow the administrator-approved rollback procedure rather than deleting an installed solution.

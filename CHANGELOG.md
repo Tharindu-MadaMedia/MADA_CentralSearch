@@ -1,6 +1,27 @@
 # Changelog
 
-## Unreleased
+## 1.2.0.0 — 2026-11-30 production package
+
+- Packages the owner-tested DEV 1.0.0.6 GS-01, GS-03, GS-04 and GS-05 functionality with MADA_Common 2.1.0. GS-02 date correction remains deferred. Production deployment and restricted-user, performance and other live acceptance are not asserted.
+
+## 1.0.0.6 — 2026-11-30 local DEV build
+
+- Use MADA_Common 2.1.0 structured expressions for optional repository keyword metadata, automatically search on investor selection, and show native investor and repository count estimates. Live validation remains pending. Communication Date Only correction is blocked by insufficient historical and DST evidence.
+
+- Local DEV package built and validated; live DEV acceptance remains pending. GS-02 remains deferred.
+
+## 1.1.0.0 - 2026-11-30 production package
+
+- First production package includes Global Search Phase 2A, standalone Communication Search, investor dropdown, Home navigation and separately deployed Search stylesheet alignment. Owner accepted the existing build environment for this release; IT approval and applicable organizational policy remain distinct. Production deployment and acceptance remain pending.
+
+## 1.0.0.5 - 2026-11-28 local DEV build
+
+- Owner-authorized same-version rebuild adds a shared Home link to both web parts, configured by `APPHUB / Hub.Landingpage.Url`. The original package and checksum remain archived separately; live navigation remains to be verified.
+
+- Record administrator verification of the shared Investor lookup target and the direct Letter `letterId` route; configured navigation and live acceptance remain pending.
+
+- Phase 2A configuration-driven Global Search in the existing web part uses MADA_Common scoped mixed-repository queries, search filters, validated result identities and configured Letter navigation. Live DEV acceptance remains pending.
+- Phase 2A review tightened navigation containment, registry validation, result identity and total checks, safe diagnostics and stale-response handling; mixed/Letter queries omit native excerpts. The three confirmed Date Only fields use unshifted calendar bounds and timezone-independent calendar-date display; live source-to-index verification remains pending.
 
 ## 1.0.0.4 - 2026-11-28 local DEV build
 

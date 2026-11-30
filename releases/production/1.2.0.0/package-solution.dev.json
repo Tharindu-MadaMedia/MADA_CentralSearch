@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "mada-central-search-client-side-solution",
+    "id": "463de0da-72eb-497a-b535-a9d41f8c3c0a",
+    "version": "1.0.0.6",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "MADA Central Search description"
+      },
+      "longDescription": {
+        "default": "MADA Central Search description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mada-central-search Feature",
+        "description": "The feature that activates elements of the mada-central-search solution.",
+        "id": "a5f7fb1c-1b63-477c-9543-d36f978afeeb",
+        "version": "1.0.0.6"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mada-central-search.sppkg"
+  }
+}

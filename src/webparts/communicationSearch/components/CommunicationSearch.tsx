@@ -5,6 +5,7 @@ import type { IMadaSearchResponse } from 'mada-common';
 import { Criteria, Investor, SearchConfig, loadConfiguration, listInvestors, getInvestor, isInvestorAmbiguous, libraryUrl, searchCommunications } from '../CommunicationService';
 import type { ICommunicationSearchProps } from './ICommunicationSearchProps';
 import { readSearchState, writeSearchState } from '../SearchState';
+import HomeNavigation from '../../shared/HomeNavigation';
 
 const initial: Criteria = { text:'', mode:'terms', subject:'', subjectMode:'terms', sender:'', recipient:'', direction:'', type:'', from:'', to:'', sort:'newest', page:0 };
 /** Render a scoped search interface; all result values remain React text nodes. */
@@ -99,6 +100,7 @@ export default function CommunicationSearch(props: ICommunicationSearchProps): R
       <div className="mada-wordmark" aria-label="MADA Media"><span className="mada-wordmark-name" aria-hidden="true">{'\u0645\u0640\u0640\u0640\u062f\u0649'}<br />MADA.</span><span className="mada-wordmark-caption" aria-hidden="true">MEDIA</span></div>
     </div></header>
     <div className="mada-shell">
+      <HomeNavigation client={props.client} webUrl={props.webUrl} />
       {props.themeUnavailable && <p className="mada-alert mada-alert-warning" role="status">The shared theme could not be loaded. Search remains available.</p>}
       {!ready && <p className="mada-empty" role="status">Loading search configuration...</p>}
       {ready && config && !config.enabled && <p className="mada-alert">Communication Search is currently disabled.</p>}

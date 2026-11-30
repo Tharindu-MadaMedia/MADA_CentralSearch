@@ -3,7 +3,7 @@
   "solution": {
     "name": "mada-central-search-client-side-solution",
     "id": "463de0da-72eb-497a-b535-a9d41f8c3c0a",
-    "version": "1.0.0.4",
+    "version": "1.0.0.6",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,
@@ -30,7 +30,7 @@
         "title": "mada-central-search Feature",
         "description": "The feature that activates elements of the mada-central-search solution.",
         "id": "a5f7fb1c-1b63-477c-9543-d36f978afeeb",
-        "version": "1.0.0.4"
+        "version": "1.0.0.6"
       }
     ]
   },
