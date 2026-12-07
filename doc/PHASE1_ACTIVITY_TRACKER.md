@@ -73,3 +73,13 @@ Offline verification: 27 service/state tests and 10 UI tests passed, as did pack
 
 2026-11-28 09:53 +04:00: owner-approved local baseline recovery and local 1.0.0.4 build succeeded. Canonical package SHA-256 `6643e901ec4c3bc9503648343859beda2c9b86422c5143c6d9cfc701a0174ee7`; package identities and advanced filter bundle markers verified. Heft Jest found zero tests. No deployment; DEV acceptance and IT integrity gate remain open.
 
+# 2026-12-01 — Phase 03 advanced keyword integration
+
+Global Search source integrates the installed MADA_Common 2.2.0 advanced keyword API; standalone Communication Search retains legacy search semantics. Road Works was reported onboarded by configuration, and direct SharePoint tests identified a mandatory standalone ampersand as the observed failure. New source remains unbuilt and live acceptance is pending; see [DEV acceptance](GlobalSearch/Advanced-Keyword-DEV-Acceptance.md).
+
+Subsequent update: local DEV build 1.0.0.8 packages this change with SHA-256 `7f0d6d685e4048a0c7ab2263e90c578254d285903b715fecb6e58e1b51becf77`; live acceptance and deployment remain pending. The approved Phase 03 DEV-only exception applies to the two documented historical CSS audit failures; production remains blocked.
+
+2026-12-01: owner confirms DEV deployment of 1.0.0.8 with MADA_Common 2.2.0 and all 25 advanced-keyword and existing-functionality tests passed, including the original slash/ampersand reference and restricted-user search. GR-22 is DEV accepted and the original defect is closed in DEV. This is an owner report; individual requests, screenshots, actual counts and the deployed package hash were not independently captured. New list and document-library onboarding under GR-17 remains pending; see [next iteration](GlobalSearch/Phase03-New-Repository-DEV-Acceptance.md).
+
+2026-12-07: owner requested DEV onboarding closure for GR-01, GR-02 and GR-17 after confirming list and library configuration. D12 Investor counts remains an open partial failure, its correction is unbuilt, and independent hash/mapped-field evidence and Phase B acceptance were not supplied. See [acceptance record](GlobalSearch/Phase03-New-Repository-DEV-Acceptance.md).
+

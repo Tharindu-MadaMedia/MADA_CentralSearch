@@ -56,8 +56,16 @@ function validateArchive(root, dir, version) {
   const config = configuration(root), file = path.join(dir, config.filename);
   const hash = inspect(file, version, config.filename);
   const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'release-manifest.json'), 'utf8'));
-  if (manifest.packageFileName !== config.filename || manifest.productionVersion !== version || manifest.packageSha256?.toLowerCase() !== hash || path.basename(manifest.artifactLocation || '') !== config.filename) throw new Error('Archive manifest mismatch');
-  if (fs.readFileSync(path.join(dir, 'SHA256.txt'), 'utf8').trim() !== `${hash}  ${config.filename}`) throw new Error('Archive checksum mismatch');
+  const legacy = manifest.packageFileName === undefined && manifest.productionVersion === undefined && manifest.packageSha256 === undefined && manifest.artifactLocation === undefined;
+  if (legacy ? manifest.package !== config.filename || manifest.version !== version || manifest.sha256?.toLowerCase() !== hash : manifest.packageFileName !== config.filename || manifest.productionVersion !== version || manifest.packageSha256?.toLowerCase() !== hash || path.basename(manifest.artifactLocation || '') !== config.filename) throw new Error('Archive manifest mismatch');
+  const checksums = [`${hash}  ${config.filename}`];
+  if (manifest.stylesheet !== undefined || manifest.stylesheetSha256 !== undefined) {
+    if (manifest.stylesheet !== 'mada-search.css' || !/^[a-f0-9]{64}$/i.test(manifest.stylesheetSha256 || '')) throw new Error('Archive stylesheet manifest mismatch');
+    const stylesheetHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(dir, manifest.stylesheet))).digest('hex');
+    if (stylesheetHash !== manifest.stylesheetSha256.toLowerCase()) throw new Error('Archive stylesheet checksum mismatch');
+    checksums.push(`${stylesheetHash}  ${manifest.stylesheet}`);
+  }
+  if (fs.readFileSync(path.join(dir, 'SHA256.txt'), 'utf8').trim().split(/\r?\n/).join('\n') !== checksums.join('\n')) throw new Error('Archive checksum mismatch');
   if (fs.readdirSync(dir).some(name => name.toLowerCase().endsWith('.sppkg') && name !== config.filename)) throw new Error('Unexpected package in archive');
   return hash;
 }

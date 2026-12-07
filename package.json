@@ -19,7 +19,7 @@
     "@microsoft/sp-office-ui-fabric-core": "1.23.2",
     "@microsoft/sp-property-pane": "1.23.2",
     "@microsoft/sp-webpart-base": "1.23.2",
-    "mada-common": "file:../Packages/mada-common-2.1.0.tgz",
+    "mada-common": "file:../Packages/mada-common-2.2.0.tgz",
     "react": "17.0.1",
     "react-dom": "17.0.1",
     "tslib": "2.3.1"

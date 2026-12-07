@@ -1,0 +1,16 @@
+{
+  "solutionVersion": "1.0.0.8",
+  "applicationVersion": "0.0.1",
+  "madaCommonVersion": "2.2.0",
+  "package": "mada-central-search.sppkg",
+  "sizeBytes": 88380,
+  "sha256": "7f0d6d685e4048a0c7ab2263e90c578254d285903b715fecb6e58e1b51becf77",
+  "solutionId": "463de0da-72eb-497a-b535-a9d41f8c3c0a",
+  "featureId": "a5f7fb1c-1b63-477c-9543-d36f978afeeb",
+  "componentIds": ["6512dd95-cb42-4e23-bf9f-58482eccddd7", "aba5b46d-990d-4672-8937-f4d31a89882f"],
+  "validation": "121 application tests; package fixtures, TypeScript, ESLint, production bundling, preflight and postflight passed; Heft Jest discovered zero tests",
+  "historicalAudit": "1.1.0.0 and 1.2.0.0 archived stylesheets fail their recorded hashes; owner-approved Phase 03 DEV exception applies only to unchanged documented files. Production archives remain unchanged and release blocked.",
+  "exceptionReference": "doc/GlobalSearch/Phase03-DEV-Build1-Integrity-Investigation.md",
+  "deployment": "not deployed",
+  "acceptance": "pending"
+}
