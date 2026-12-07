@@ -1,0 +1,149 @@
+@import url("./mada-pastel-extension.css");
+
+/* MADA Media-inspired shared application design system
+   Version 1.1.0 | SPFx / React / standalone HTML
+   Approximate palette: confirm official brand tokens with MADA Media.
+   Scope every application under .mada-app to avoid altering SharePoint chrome.
+*/
+.mada-app {
+  --mada-navy: #071f51;
+  --mada-navy-strong: #06183b;
+  --mada-blue: #1155ee;
+  --mada-blue-hover: #0c43c0;
+  --mada-blue-light: #eaf1ff;
+  --mada-yellow: #ffdb45;
+  --mada-yellow-soft: #fff8d9;
+  --mada-white: #ffffff;
+  --mada-canvas: #f7f9fd;
+  --mada-surface: #ffffff;
+  --mada-surface-alt: #f3f6fb;
+  --mada-border: #dce4f0;
+  --mada-text: #172b49;
+  --mada-muted: #64748b;
+  --mada-success: #167347;
+  --mada-success-bg: #e7f6ed;
+  --mada-warning: #8a5b00;
+  --mada-warning-bg: #fff4d2;
+  --mada-danger: #b42332;
+  --mada-danger-bg: #fff0f0;
+  --mada-info: #1554a4;
+  --mada-info-bg: #eaf2ff;
+  --mada-radius-sm: 6px;
+  --mada-radius: 10px;
+  --mada-radius-lg: 16px;
+  --mada-shadow: 0 3px 14px rgba(7,31,81,.06);
+  --mada-focus: 0 0 0 3px rgba(17,85,238,.17);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--mada-text);
+  background: var(--mada-canvas);
+  font-size: 14px;
+  line-height: 1.5;
+  color-scheme: light;
+}
+.mada-app, .mada-app *, .mada-app *::before, .mada-app *::after { box-sizing: border-box; }
+.mada-app :where(h1,h2,h3,h4,p) { margin-top: 0; }
+.mada-app :where(h1,h2,h3,h4) { color: var(--mada-navy); line-height: 1.25; }
+.mada-app h1 { font-size: clamp(23px,2.4vw,32px); font-weight: 750; }
+.mada-app h2 { font-size: 21px; font-weight: 700; }
+.mada-app h3 { font-size: 17px; font-weight: 700; }
+.mada-app a { color: var(--mada-blue); text-decoration: none; }
+.mada-app a:hover { text-decoration: underline; }
+.mada-app :where(button,input,select,textarea) { font: inherit; }
+.mada-app :where(button,a,input,select,textarea):focus-visible { outline: 2px solid var(--mada-blue); outline-offset: 2px; }
+.mada-app .mada-shell { max-width: 1440px; margin-inline: auto; padding: 24px; }
+.mada-app .mada-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; background: var(--mada-white); padding: 18px 24px; border-bottom: 3px solid var(--mada-yellow); }
+.mada-app .mada-brand { display: flex; align-items: center; gap: 12px; color: var(--mada-navy); font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+.mada-app .mada-brand-mark { width: 8px; height: 34px; border-radius: 4px; background: var(--mada-yellow); }
+.mada-app .mada-subtitle { color: var(--mada-muted); font-size: 13px; }
+.mada-app .mada-page-heading { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+.mada-app .mada-card { background: var(--mada-surface); border: 1px solid var(--mada-border); border-radius: var(--mada-radius-lg); box-shadow: var(--mada-shadow); padding: 22px; }
+.mada-app .mada-card + .mada-card { margin-top: 16px; }
+.mada-app .mada-card-title { font-size: 16px; font-weight: 700; color: var(--mada-navy); margin-bottom: 16px; }
+.mada-app .mada-grid { display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 16px; }
+.mada-app .mada-col-3 { grid-column: span 3; }
+.mada-app .mada-col-4 { grid-column: span 4; }
+.mada-app .mada-col-6 { grid-column: span 6; }
+.mada-app .mada-col-8 { grid-column: span 8; }
+.mada-app .mada-col-12 { grid-column: span 12; }
+.mada-app .mada-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.mada-app .mada-label { color: var(--mada-navy); font-weight: 650; font-size: 13px; }
+.mada-app .mada-required::after { content: ' *'; color: var(--mada-danger); }
+.mada-app .mada-input, .mada-app .mada-select, .mada-app .mada-textarea { width: 100%; min-height: 40px; border: 1px solid #bac9db; border-radius: var(--mada-radius-sm); background: #fff; color: var(--mada-text); padding: 9px 12px; transition: border-color .15s,box-shadow .15s; }
+.mada-app .mada-textarea { min-height: 100px; resize: vertical; }
+.mada-app :is(.mada-input,.mada-select,.mada-textarea):focus { outline: none; border-color: var(--mada-blue); box-shadow: var(--mada-focus); }
+.mada-app :is(.mada-input,.mada-select,.mada-textarea):disabled, .mada-app .mada-readonly { background: var(--mada-surface-alt); color: #53657f; cursor: not-allowed; }
+.mada-app .mada-help { font-size: 12px; color: var(--mada-muted); }
+.mada-app .mada-error-text { font-size: 12px; color: var(--mada-danger); }
+.mada-app .mada-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; border-radius: 8px; border: 1px solid transparent; padding: 9px 16px; font-weight: 650; cursor: pointer; transition: background .15s,border-color .15s,transform .15s; text-decoration: none; }
+.mada-app .mada-btn:disabled { opacity: .55; cursor: not-allowed; }
+.mada-app .mada-btn-primary { background: var(--mada-blue); color: #fff; }
+.mada-app .mada-btn-primary:not(:disabled):hover { background: var(--mada-blue-hover); color: #fff; text-decoration: none; }
+.mada-app .mada-btn-secondary { background: #fff; color: var(--mada-navy); border-color: var(--mada-border); }
+.mada-app .mada-btn-secondary:not(:disabled):hover { background: var(--mada-surface-alt); }
+.mada-app .mada-btn-accent { background: var(--mada-yellow); color: var(--mada-navy-strong); }
+.mada-app .mada-btn-accent:not(:disabled):hover { background: #f2c92b; }
+.mada-app .mada-btn-danger { background: #fff; color: var(--mada-danger); border-color: #edb4ba; }
+.mada-app .mada-btn-danger:not(:disabled):hover { background: var(--mada-danger-bg); }
+.mada-app .mada-btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.mada-app .mada-nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 16px; background: #fff; border-bottom: 1px solid var(--mada-border); }
+.mada-app .mada-nav-link { display: inline-flex; padding: 9px 13px; border-radius: 7px; font-weight: 600; color: var(--mada-muted); }
+.mada-app .mada-nav-link:hover { background: var(--mada-surface-alt); text-decoration: none; }
+.mada-app .mada-nav-link[aria-current='page'], .mada-app .mada-nav-link.is-active { color: var(--mada-blue); background: var(--mada-blue-light); }
+.mada-app .mada-table-wrap { overflow-x: auto; border: 1px solid var(--mada-border); border-radius: var(--mada-radius); background: #fff; }
+.mada-app .mada-table { width: 100%; border-collapse: collapse; min-width: 650px; }
+.mada-app .mada-table th { background: #f0f4fa; color: var(--mada-navy); text-align: left; font-size: 12px; font-weight: 750; padding: 12px 14px; white-space: nowrap; }
+.mada-app .mada-table td { padding: 12px 14px; border-top: 1px solid var(--mada-border); vertical-align: middle; }
+.mada-app .mada-table tbody tr:hover { background: #f8faff; }
+.mada-app .mada-badge { display: inline-flex; align-items: center; padding: 4px 9px; border-radius: 999px; font-size: 12px; font-weight: 650; white-space: nowrap; }
+.mada-app .mada-badge-info { background: var(--mada-info-bg); color: var(--mada-info); }
+.mada-app .mada-badge-success { background: var(--mada-success-bg); color: var(--mada-success); }
+.mada-app .mada-badge-warning { background: var(--mada-warning-bg); color: var(--mada-warning); }
+.mada-app .mada-badge-danger { background: var(--mada-danger-bg); color: var(--mada-danger); }
+.mada-app .mada-badge-neutral { background: #edf1f6; color: #4d5e75; }
+.mada-app .mada-stat { border: 1px solid var(--mada-border); background: #fff; border-radius: var(--mada-radius-lg); padding: 18px; }
+.mada-app .mada-stat-label { color: var(--mada-muted); font-size: 12px; font-weight: 650; }
+.mada-app .mada-stat-value { color: var(--mada-navy); font-size: 30px; font-weight: 800; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.mada-app .mada-stat-accent { border-top: 4px solid var(--mada-yellow); }
+.mada-app .mada-alert { padding: 12px 14px; border: 1px solid var(--mada-border); border-left: 4px solid var(--mada-blue); border-radius: 8px; background: var(--mada-blue-light); }
+.mada-app .mada-alert-warning { background: var(--mada-warning-bg); border-left-color: #b7791f; }
+.mada-app .mada-alert-danger { background: var(--mada-danger-bg); border-left-color: var(--mada-danger); }
+.mada-app .mada-divider { border: 0; border-top: 1px solid var(--mada-border); margin: 18px 0; }
+.mada-app .mada-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.mada-app .mada-empty { padding: 36px 16px; text-align: center; color: var(--mada-muted); }
+.mada-app .mada-timeline { list-style: none; margin: 0; padding: 0 0 0 20px; border-left: 2px solid var(--mada-border); }
+.mada-app .mada-timeline-item { position: relative; padding: 0 0 22px 18px; }
+.mada-app .mada-timeline-item::before { content: ''; position: absolute; top: 4px; left: -27px; width: 12px; height: 12px; border-radius: 50%; background: var(--mada-blue); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--mada-border); }
+.mada-app .mada-timeline-meta { font-size: 12px; color: var(--mada-muted); }
+.mada-app .mada-editor { min-height: 220px; border: 1px solid #bac9db; border-radius: var(--mada-radius-sm); background: #fff; padding: 14px; overflow-wrap: anywhere; }
+.mada-app .mada-editor:focus-within { border-color: var(--mada-blue); box-shadow: var(--mada-focus); }
+.mada-app .mada-editor table { border-collapse: collapse; max-width: 100%; }
+.mada-app .mada-editor td, .mada-app .mada-editor th { border: 1px solid var(--mada-border); padding: 8px; }
+.mada-app .mada-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 900px) { .mada-app .mada-col-3, .mada-app .mada-col-4 { grid-column: span 6; } .mada-app .mada-col-8 { grid-column: span 12; } }
+@media (max-width: 600px) { .mada-app .mada-shell { padding: 14px; } .mada-app .mada-header { padding: 14px; } .mada-app .mada-card { padding: 16px; } .mada-app .mada-col-3, .mada-app .mada-col-4, .mada-app .mada-col-6 { grid-column: span 12; } .mada-app .mada-btn-row .mada-btn { flex: 1 1 auto; } }
+@media (prefers-reduced-motion: reduce) { .mada-app *, .mada-app *::before, .mada-app *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* Compact document actions: filename and button remain on the same flex row. */
+.mada-app .mada-document-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; min-width: 0; margin-block: 6px; font-size: 14px; }
+.mada-app .mada-document-row > label { flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.mada-app .mada-btn.mada-btn-compact { flex: 0 0 auto; width: auto; min-height: 28px; padding: 4px 8px; font-size: 12px; line-height: 1.2; white-space: nowrap; }
+
+/* Shared application header v1.1.0. Title/subtitle are supplied by each page.
+   Dedicated header tokens preserve the common brand without changing legacy app palettes. */
+.mada-app { --mada-header-background: #123153; --mada-header-title: #ffdc4b; --mada-header-subtitle: #dce6f4; }
+.mada-app .mada-app-header { background: var(--mada-header-background); color: var(--mada-white); }
+.mada-app .mada-app-header-inner { max-width: 1280px; margin-inline: auto; padding: 23px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.mada-app .mada-app-title { margin: 0; color: var(--mada-header-title); font-size: 24px; line-height: 1.2; }
+.mada-app .mada-app-subtitle { margin: 5px 0 0; font-size: 13px; color: var(--mada-header-subtitle); }
+.mada-app .mada-wordmark { text-align: end; line-height: 1; flex: none; }
+.mada-app .mada-wordmark-name { font-size: 32px; font-weight: 700; letter-spacing: -1px; }
+.mada-app .mada-wordmark-caption { display: block; letter-spacing: 6px; font-size: 9px; margin-top: 5px; }
+@media (max-width: 560px) {
+  .mada-app .mada-app-header-inner { padding: 20px; align-items: flex-start; }
+}
+@media (max-width: 560px) {
+  .mada-app .mada-app-title { font-size: 20px; }
+}
+@media (max-width: 560px) {
+  .mada-app .mada-wordmark-name { font-size: 23px; }
+}

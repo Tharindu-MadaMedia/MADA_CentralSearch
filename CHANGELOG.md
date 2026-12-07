@@ -1,5 +1,26 @@
 # Changelog
 
+## Unreleased — D12 Investor counts
+
+- Use an Investor-enabled repository scope for Investor refiners without excluding other repositories from All results. Label the scope and keep count/refiner warnings independent. Live DEV validation and a separately authorized build remain pending.
+
+## 1.0.0.8 — 2026-12-01 local DEV build
+
+- Global Search uses MADA_Common 2.2.0 advanced keyword analysis and repository-specific native/property alternatives. Adds validation guidance and compact search tips. The Road Works punctuation defect and advanced syntax need live DEV verification. Standalone Communication Search retains legacy semantics.
+
+## 1.0.0.7 — 2026-12-01 local DEV build
+
+- Global Search investor count entries can filter the current search when the indexed label uniquely matches an available investor. Unknown and duplicate names are disabled; the existing server-side ambiguity check remains in force. Configuration-only onboarding requires live acceptance.
+- Started generic list and library support with native title and full-text search, scoped document/list branches, optional Investor mapping, safe source-root links and optional configured keyword properties. Remaining onboarding features and live validation are outstanding.
+- GR-03/GR-04: generic cards support validated configured display fields and same-site application-record links using ListItemID. Live indexing and destination validation remain pending.
+- GR-11: record safe initialization failure references using configured logging or console fallback. GR-05: exclude unrelated repository-specific filters from generic repository counts. GR-15: start a versioned evidence register without creating mappings.
+- GR-12: allow validated repository colors for result labels, category tabs and counts, and show result-type icons; visual accessibility and DEV validation remain pending.
+- GR-14: add owner-approved generic repository text, configured choice, Boolean and Date Only or Dubai Date and Time range filters. Numeric ranges and indexed-refiner controls remain deferred; live schema and date validation are pending.
+- GR-14 clarification: independently declare display property types, report invalid date ranges and emit sanitized repository-specific configuration and runtime diagnostics. Track numeric range and indexed-refiner enhancements as GR-19 and GR-20.
+- GR-12: allow a validated repository icon to be selected from the supported icon set.
+- Phase 03 assessment: add deterministic repository appearance defaults, category icons and state indication; extend safe diagnostics to search/count/refiner failures; document Road Works DEV onboarding and Phase A readiness. Live acceptance remains outstanding.
+- Highlight the selected category with a stronger outline and check mark. The package is for DEV testing; generic onboarding and live acceptance remain pending.
+
 ## 1.2.0.0 — 2026-11-30 production package
 
 - Packages the owner-tested DEV 1.0.0.6 GS-01, GS-03, GS-04 and GS-05 functionality with MADA_Common 2.1.0. GS-02 date correction remains deferred. Production deployment and restricted-user, performance and other live acceptance are not asserted.

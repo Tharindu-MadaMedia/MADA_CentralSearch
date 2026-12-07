@@ -1,5 +1,25 @@
 # CentralSearch version history and release rules
 
+## Local DEV build 1.0.0.8
+
+- 2026-12-01: the owner confirms this build was deployed to DEV and all 25 advanced keyword and existing-functionality acceptance tests passed, including the original Road Works slash/ampersand reference. This is owner-confirmed; deployed package checksum and individual test artifacts were not independently captured. GR-22 accepted in DEV; GR-17 list/library onboarding and production acceptance remain pending.
+
+- 2026-12-01 13:19 +04:00: application 0.0.1, solution/feature 1.0.0.7 to 1.0.0.8, MADA_Common 2.2.0. Includes GR-22 advanced keyword validation, repository-specific native and managed-property keyword alternatives, phrase and indexed-term prefix searches, compact help and the special-character correction awaiting live validation. Generic repository framework and existing category highlighting are retained.
+- Working and `artifacts/local-builds/1.0.0.8/mada-central-search.sppkg`: 88,380 bytes, SHA-256 `7f0d6d685e4048a0c7ab2263e90c578254d285903b715fecb6e58e1b51becf77`; solution, feature and both web-part identities verified. Canonical name unchanged. No stylesheet change is included; verify existing SiteAssets assets are current.
+- 121 application tests (27 Communication service, 10 Communication UI, 59 Global service, 23 Global UI and 2 Home), package fixtures, TypeScript, ESLint, production-mode bundling, preflight and postflight passed. Heft Jest found no test suites; application tests ran separately. Sandbox Sass spawn EPERM was resolved by authorized outside-sandbox execution. The Common 2.2.0 archive matches lockfile integrity; this is not a full dependency audit or formal IT approval.
+- Historical production archive audits still fail for the two unchanged CSS byte hashes; the owner approved a temporary, scoped Phase 03 DEV exception documented in [GR-21](GlobalSearch/Phase03-DEV-Build1-Integrity-Investigation.md). Production remains blocked. No archive was modified and no deployment or DEV acceptance is asserted.
+
+## Local DEV build 1.0.0.7
+
+- 2026-12-01: built Phase 03 Phase A source, including generic repository support, configured result fields and navigation, investor/repository counts, diagnostics, repository appearance and selected-category highlight, dynamic mappings and approved custom filters. MADA_Common 2.1.0; application version 0.0.1. DEV acceptance and deployment remain pending; GS-02, GR-19 and GR-20 are deferred.
+- Canonical `sharepoint/solution/mada-central-search.sppkg` and local archive `artifacts/local-builds/1.0.0.7/mada-central-search.sppkg`: 69,459 bytes, SHA-256 `08a03505c002ef85ea7eff6d02d80548dc20c54b44bd222eb0e9891eb3ddbb5a`. Solution, feature and component identities retained. No new SiteAssets upload is required by this build if existing assets are current.
+- 118 application tests (27 Communication service, 10 Communication UI, 57 Global service, 22 Global UI, 2 Home), package validator fixtures, TypeScript, ESLint, package preflight, optimized build and postflight passed. Heft Jest found zero suites; application tests were run separately. The sandbox blocked Sass with EPERM; authorized outside-sandbox execution passed. The Common archive hash matched lockfile integrity and its installed version was 2.1.0; this is not a complete independent dependency audit or IT approval.
+- Owner approved a one-time DEV-only exception for the recorded 1.1.0.0 and 1.2.0.0 production stylesheet audit failures. Production archives remain unchanged and blocked; recovered original bytes match recorded hashes. See [GR-21 investigation](GlobalSearch/Phase03-DEV-Build1-Integrity-Investigation.md). No production release, SharePoint deployment or DEV acceptance is implied.
+
+## Phase 03 DEV build attempt — stopped before packaging
+
+- 2026-12-01: owner authorized the next local DEV build. Version baseline 1.0.0.6 and candidate 1.0.0.7 were verified, but no version was incremented and no package was built: both production archive stylesheets differ from their recorded SHA-256 values, and historical archive manifests do not match the current archive validator schema. Production package hashes still match. See the [integrity investigation](GlobalSearch/Phase03-DEV-Build1-Integrity-Investigation.md) for both recorded and observed hashes, Git line-ending evidence, checks and unresolved provenance. Production archives remain untouched; do not apply local development recovery rules to them.
+
 ## Production package 1.2.0.0
 
 - 2026-11-30: built from owner-reported functionally tested DEV 1.0.0.6, application 0.0.1, mada-common 2.1.0. Package `releases/production/1.2.0.0/mada-central-search.sppkg`, 64,811 bytes, SHA-256 `24c9ba5afb80dd0d685668aee29730df5016d89170f21248308d6fd45f17a17c`. Both web-part bundles are byte-identical to the archived DEV package; solution/feature 1.2.0.0 and existing identities were verified. DEV configuration restored to 1.0.0.6. Not deployed.

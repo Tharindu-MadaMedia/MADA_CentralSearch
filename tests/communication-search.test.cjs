@@ -44,7 +44,7 @@ test('search transport errors preserve status and correlation ID',async () => {
  await assert.rejects(()=>exportsObject.searchCommunications(client,'https://example.test/sites/test',cfg,criteria),e=>e.status===403 && e.correlationId==='test-correlation');
 });
 test('2.0.0 advanced filters combine with existing scoped criteria using shared query construction',async()=>{
- assert.equal(require('mada-common').getCommonPackageVersion(),'2.1.0');
+ assert.equal(require('mada-common').getCommonPackageVersion(),'2.2.0');
  let payload; const client={post:async (url,options,init)=>{payload=JSON.parse(init.body).request;return emptyResponse();}};
  await exportsObject.searchCommunications(client,'https://example.test/sites/test',cfg,{...criteria,subject:'Horizon Review',subjectMode:'phrase',sender:'mira@example.test',recipient:'alpha@example.test'});
  assert.match(payload.Querytext,/SubjectProp:\"Horizon Review\"/); assert.match(payload.Querytext,/SenderProp:/); assert.match(payload.Querytext,/ToAddress|RecipientProp/); assert.match(payload.Querytext,/ListId:/); assert.match(payload.Querytext,/IsDocument:True/); assert.match(payload.Querytext,/InvestorProp=/); assert.match(payload.Querytext,/EmailDateProp/); assert.equal(payload.StartRow,10);

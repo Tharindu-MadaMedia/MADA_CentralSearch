@@ -1,5 +1,17 @@
 # Phase 1 implementation handover
 
+## Advanced keyword integration — DEV build 1.0.0.8
+
+The owner-installed MADA_Common 2.2.0 advanced keyword API is integrated in local DEV package 1.0.0.8, with per-repository scope, shared validation and keyword guidance. SHA-256 `7f0d6d685e4048a0c7ab2263e90c578254d285903b715fecb6e58e1b51becf77`. Standalone Communication Search retains existing semantics. Road Works was reported onboarded in DEV, but the special-character defect remains open until the new package passes [live acceptance](GlobalSearch/Advanced-Keyword-DEV-Acceptance.md). No deployment or production approval is implied.
+
+## Phase 03 work in progress
+
+Local DEV build 1.0.0.7 includes the Phase A implementation and selected-category outline and check mark. Package SHA-256 `08a03505c002ef85ea7eff6d02d80548dc20c54b44bd222eb0e9891eb3ddbb5a`. Deployment and live acceptance remain pending. The earlier source-state descriptions below are historical; see the [DEV configuration and validation plan](GlobalSearch/RoadWorks-DEV-Configuration-and-Validation.md) for the current handover and [version history](SOLUTION_VERSION_HISTORY.md) for build evidence.
+
+Unbuilt source makes Global Search investor count entries selectable when their indexed names uniquely match an eligible Investor master record. Selection retains the search criteria and resets paging; the existing server-side ambiguity check still applies. Unknown and duplicate names are disabled. Initial generic list and document support includes optional Investor metadata, scoped queries, configured result display, validated same-site application-record navigation and the approved GR-14 text, choice, Boolean and date-range custom filters. Numeric ranges, indexed-refiner controls and administration remain incomplete. Automated checks do not replace live confirmation of property capabilities, dates, refiner values, configured destination support, path formats, identity, counts, permissions or accessibility. Do not activate the proposed Road Works registration on this basis. GS-02 remains blocked pending date evidence. See the [Phase 03 backlog](Prompts/GS-Phase-03/GlobalSearch-GenericRepository-Backlog-Phase03.md), [user guide](GlobalSearch/GlobalSearch-User-Guide.html) and [administration guide](GlobalSearch/GlobalSearch-Administration-Guide.html).
+
+GR-11 initialization diagnostics now produce a safe reference and attempt an Application_Logs write when Global logging is enabled; otherwise or on failure they use the browser console. Live log permissions and delivery remain unverified. GR-05 generic count requests now remove unrelated repository-specific criteria. GR-15 mapping-register work has started without allocating or validating any new properties. GR-12 supports optional validated colors and allowlisted repository icons; type-specific color defaults and live accessibility checks remain outstanding.
+
 ## Phase 2A Global Search
 
 Production package 1.2.0.0 was built from the owner-tested DEV 1.0.0.6 scope, with both web-part bundles verified byte-identical. It is not deployed. See [release notes](../releases/production/1.2.0.0/ReleaseNotes.md) and [production configuration candidates](GlobalSearch/GlobalSearch-Production-Repository-Configuration.md); compare candidates to live records. GS-02 and unverified live acceptance remain open.

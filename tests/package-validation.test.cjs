@@ -41,6 +41,15 @@ try {
   assert.throws(() => validator.validateArchive(root, archive, '1.1.0.0'));
   manifest.packageFileName = 'wrong.sppkg'; fs.writeFileSync(path.join(archive, 'release-manifest.json'), JSON.stringify(manifest)); assert.throws(() => validator.validateArchive(root, archive, '1.2.0.0'));
   manifest.packageFileName = canonical.filename; fs.writeFileSync(path.join(archive, 'release-manifest.json'), JSON.stringify(manifest)); fs.writeFileSync(path.join(archive, 'SHA256.txt'), `wrong  ${canonical.filename}\n`); assert.throws(() => validator.validateArchive(root, archive, '1.2.0.0'));
+  const css = Buffer.from('example stylesheet'); const cssHash = crypto.createHash('sha256').update(css).digest('hex');
+  fs.writeFileSync(path.join(archive, 'mada-search.css'), css);
+  const legacy = {version:'1.2.0.0',package:canonical.filename,sha256:hash,stylesheet:'mada-search.css',stylesheetSha256:cssHash};
+  fs.writeFileSync(path.join(archive, 'release-manifest.json'), JSON.stringify(legacy));
+  fs.writeFileSync(path.join(archive, 'SHA256.txt'), `${hash}  ${canonical.filename}\r\n${cssHash}  mada-search.css\r\n`);
+  assert.equal(validator.validateArchive(root, archive, '1.2.0.0'), hash);
+  fs.writeFileSync(path.join(archive, 'mada-search.css'), 'modified'); assert.throws(() => validator.validateArchive(root, archive, '1.2.0.0'), /stylesheet checksum mismatch/);
+  fs.writeFileSync(path.join(archive, 'mada-search.css'), css); legacy.stylesheetSha256='0'.repeat(64); fs.writeFileSync(path.join(archive, 'release-manifest.json'), JSON.stringify(legacy)); assert.throws(() => validator.validateArchive(root, archive, '1.2.0.0'), /stylesheet checksum mismatch/);
+  legacy.stylesheetSha256=cssHash;legacy.package='other.sppkg';fs.writeFileSync(path.join(archive, 'release-manifest.json'), JSON.stringify(legacy));assert.throws(() => validator.validateArchive(root, archive, '1.2.0.0'), /manifest mismatch/);
   const compatibility = path.join(root, 'compatibility'); mkdir(compatibility);
   const result = validator.prepareCompatibilityCopy(file, compatibility, 'mada-central-search_1.1.0.0.sppkg', '1.2.0.0', hash); assert.equal(result.hash, hash);
   assert.throws(() => validator.prepareCompatibilityCopy(file, compatibility, 'mada-central-search_1.1.0.0.sppkg', '1.2.0.0', hash));
