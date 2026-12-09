@@ -1,5 +1,9 @@
 # Phase 1 implementation handover
 
+## Local DEV build 1.0.0.9
+
+Build 1.0.0.9 packages Search Configuration and the D12 Investor-refiner fix, with MADA_Common 2.2.0. SHA-256 `8d7b0ef039091ec7ce5d29e3051f12396fc01a0d3779bcd377493b0123c6aba9`. The package is not deployed or DEV accepted; follow the [administration implementation record](GlobalSearch/Phase03-Administration-Implementation.md) and [version history](SOLUTION_VERSION_HISTORY.md) for prerequisites, live tests, audit and recovery.
+
 ## Advanced keyword integration — DEV build 1.0.0.8
 
 The owner-installed MADA_Common 2.2.0 advanced keyword API is integrated in local DEV package 1.0.0.8, with per-repository scope, shared validation and keyword guidance. SHA-256 `7f0d6d685e4048a0c7ab2263e90c578254d285903b715fecb6e58e1b51becf77`. Standalone Communication Search retains existing semantics. Road Works was reported onboarded in DEV, but the special-character defect remains open until the new package passes [live acceptance](GlobalSearch/Advanced-Keyword-DEV-Acceptance.md). No deployment or production approval is implied.

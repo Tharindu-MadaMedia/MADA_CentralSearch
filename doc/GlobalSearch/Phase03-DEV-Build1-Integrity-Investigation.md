@@ -1,5 +1,9 @@
 # Phase 03 DEV build 1 — pre-build integrity investigation
 
+## Owner direction, 2026-12-08
+
+The owner confirmed the previously investigated line-ending differences and directed that these two known stylesheet discrepancies no longer block production preparation as an exceptional approval. This direction concerns only the documented 1.1.0.0 and 1.2.0.0 stylesheet differences; it does not establish the original checkout bytes, change the recorded checksums, or waive other integrity checks. The immutable archive files and failed byte-level audit results remain unchanged. Any changed or additional discrepancy requires separate investigation. Applicable organizational security requirements remain in force.
+
 Recorded 2026-12-01. The owner requested the next local DEV build; no build or package mutation was performed because mandatory archive validation identified unresolved production archive evidence discrepancies. No archive, checksum or historical manifest was altered. This document does not infer corruption, intent, an actor or an exact cause.
 
 ## Version and validation evidence

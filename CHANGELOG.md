@@ -1,8 +1,13 @@
 # Changelog
 
-## Unreleased — D12 Investor counts
+## 1.3.0.0 — 2026-12-08 production package
 
-- Use an Investor-enabled repository scope for Investor refiners without excluding other repositories from All results. Label the scope and keep count/refiner warnings independent. Live DEV validation and a separately authorized build remain pending.
+- Includes the full current solution: Communication Search, Global Search and the Search Configuration web part, plus the D12 Investor refiner correction. Live DEV acceptance of build 1.0.0.9, production deployment and security, permissions, accessibility and recovery validation remain pending.
+
+## 1.0.0.9 — 2026-12-07 local DEV build
+
+- Add the Search Configuration web part with repository discovery, form-based configuration, validation, scoped preview, disabled-first registration, ETag-protected edits and best-effort audit logging. DEV validation, actual permissions and cross-record coordination remain outstanding.
+- Use an Investor-enabled repository scope for Investor refiners without excluding other repositories from All results. Label the scope and keep count/refiner warnings independent. Live DEV validation remains pending.
 
 ## 1.0.0.8 — 2026-12-01 local DEV build
 

@@ -1,5 +1,9 @@
 # Production releases
 
+## 1.3.0.0 — 2026-12-08
+
+Production package generated, not deployed. Includes Search Configuration, Communication Search and Global Search; source DEV 1.0.0.9, MADA_Common 2.2.0. Package `releases/production/1.3.0.0/mada-central-search.sppkg`, SHA-256 `052297d3de1670ab80683078f5909459364fd0488206d24968b559eff2704048`. The owner accepted the existing installation for this release and the two documented historical stylesheet differences; neither constitutes IT approval or changes the failed historical audits. DEV and production acceptance remain outstanding. See archived release notes for deployment checks.
+
 ## 1.2.0.0 — 2026-11-30
 
 Production package generated, not deployed; owner reports DEV 1.0.0.6 functional testing passed. MADA_Common 2.1.0, application 0.0.1. Package `releases/production/1.2.0.0/mada-central-search.sppkg`, SHA-256 `24c9ba5afb80dd0d685668aee29730df5016d89170f21248308d6fd45f17a17c`; both JavaScript bundles match archived DEV 1.0.0.6. See the release manifest, source hashes and release notes for provenance, the owner-accepted build environment exception, rollback and outstanding acceptance. GS-02 remains deferred.

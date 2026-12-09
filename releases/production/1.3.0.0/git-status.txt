@@ -1,0 +1,32 @@
+ M .vscode/settings.json
+ M CHANGELOG.md
+ M config/config.json
+ M config/package-solution.json
+ M config/release-version.json
+ M doc/Functions/index.html
+ M doc/GlobalSearch/GlobalSearch-Administration-Guide.html
+ M doc/GlobalSearch/GlobalSearch-User-Guide.html
+ M doc/GlobalSearch/Phase03-Administration-Implementation.md
+ M doc/GlobalSearch/Phase03-DEV-Build1-Integrity-Investigation.md
+ M doc/IMPLEMENTATION_HANDOVER.md
+ M doc/PHASE1_ACTIVITY_TRACKER.md
+ M doc/Prompts/GS-Phase-03/GlobalSearch-GenericRepository-Backlog-Phase03.md
+ M doc/SOLUTION_VERSION_HISTORY.md
+ M src/webparts/madaCentralSearch/GlobalSearchService.ts
+?? Lists/
+?? doc/Functions/SearchAdministration.html
+?? releases/production/1.3.0.0/
+?? scripts/temp-release-130.cjs
+?? src/webparts/searchAdmin/AdminConfiguration.ts
+?? src/webparts/searchAdmin/AdminPreview.ts
+?? src/webparts/searchAdmin/AdminWrite.ts
+?? src/webparts/searchAdmin/RepositoryDiscovery.ts
+?? src/webparts/searchAdmin/SearchAdminWebPart.manifest.json
+?? src/webparts/searchAdmin/SearchAdminWebPart.ts
+?? src/webparts/searchAdmin/components/
+?? tests/search-admin-audit-integration.test.cjs
+?? tests/search-admin-configuration.test.cjs
+?? tests/search-admin-discovery.test.cjs
+?? tests/search-admin-preview.test.cjs
+?? tests/search-admin-ui.test.cjs
+?? tests/search-admin-write.test.cjs

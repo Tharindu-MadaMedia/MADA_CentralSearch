@@ -1,5 +1,7 @@
 # Phase 1 activity tracker
 
+Local DEV build 1.0.0.9 packages Search Configuration and the D12 Investor-refiner correction. 147 offline application tests and package checks passed; deployment and live permissions, audit, recovery, onboarding and refiner acceptance remain pending. See [version history](SOLUTION_VERSION_HISTORY.md).
+
 ## Phase 2A Global Search source
 
 Owner reports DEV 1.0.0.6 functional testing passed. Production package 1.2.0.0 generated and validated; no deployment performed. GS-02 remains deferred and restricted-user, performance and other unverified acceptance remain open. See [release history](SOLUTION_VERSION_HISTORY.md).

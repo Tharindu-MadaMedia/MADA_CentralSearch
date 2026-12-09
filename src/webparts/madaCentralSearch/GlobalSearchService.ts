@@ -1,5 +1,5 @@
 import { SPHttpClient } from '@microsoft/sp-http';
-import { MadaConfigService, MadaSearchService, MadaSearchError, MadaKeywordValidationError, analyzeMadaKeyword, MadaLogger, createMadaSharePointLogProvider, createMadaSharePointTransport, createMadaSearchTransport } from 'mada-common';
+import { MadaConfigService, MadaConfigSnapshot, MadaSearchService, MadaSearchError, MadaKeywordValidationError, analyzeMadaKeyword, MadaLogger, createMadaSharePointLogProvider, createMadaSharePointTransport, createMadaSearchTransport } from 'mada-common';
 import type { IMadaSearchPropertyDefinition, IMadaSearchResponse, IMadaKeywordAnalysis, MadaSearchFilter, MadaAdvancedSearchExpression } from 'mada-common';
 import { isInvestorAmbiguous, Investor, libraryUrl } from '../communicationSearch/CommunicationService';
 
@@ -79,6 +79,21 @@ async function readGlobalConfig(client: SPHttpClient, web: string, setLogging:(e
   const transport = createMadaSharePointTransport({get:url => client.get(url,SPHttpClient.configurations.v1,{headers:{Accept:'application/json;odata=nometadata'}})});
   const config = new MadaConfigService({transport,webUrl:web,listTitle:'Application_Config'});
   const snapshot = await config.loadApplication('SEARCH');
+  const result=validateGlobalConfig(snapshot,setLogging);
+  if(!result.enabled)return result;
+  const repositories=result.repositories;
+  const libraries=repositories.filter(r=>r.repositoryType==='DocumentLibrary' || r.resultType==='ListItem');
+  const roots=await Promise.all(libraries.map(async r=>{ try { return await libraryUrl(client,web,r.listId); } catch { return undefined; } }));
+  libraries.forEach((r,i)=>{r.documentRoot=roots[i];});
+  const applicationRepositories=repositories.filter(r=>r.resultType!=='Letter' && r.navigation.mode==='ApplicationRecord');
+  const applicationUrls=await Promise.all(applicationRepositories.map(async r=>{try {const ref=r.navigation.urlConfig!;const value=(await config.load(ref.application,[ref.key])).getString(ref.key).trim();if(!value || Array.from(value).some(ch=>ch.charCodeAt(0)<=32 || ch==='\\') || value.startsWith('//'))return undefined;const target=new URL(value,web.replace(/\/$/,'')+'/');const base=new URL(web);if(target.protocol==='https:' && target.origin===base.origin && !target.username && !target.password && target.pathname.startsWith(base.pathname.replace(/\/$/,'')+'/')){target.hash='';return target.href;}}catch{/* A missing or unsafe destination leaves search results without links. */}return undefined;}));
+  applicationRepositories.forEach((r,i)=>{r.applicationUrl=applicationUrls[i];});
+  if(repositories.some(r=>r.resultType==='Letter')) try { const value=(await config.load('LETTER',['Letter.Landingpage.Url'])).getString('Letter.Landingpage.Url').trim(); if(!value || Array.from(value).some(ch=>ch.charCodeAt(0)<=32 || ch==='\\') || value.startsWith('//')) throw new Error('Invalid letter URL.'); const u=new URL(value,web.replace(/\/$/,'')+'/'); const base=new URL(web); if(u.protocol==='https:' && u.origin===base.origin && !u.username && !u.password && u.pathname.startsWith(base.pathname.replace(/\/$/,'')+'/')) result.letterUrl=u.href; } catch { /* Search remains available without a navigation link. */ }
+  return result;
+}
+
+/** Validate a configuration snapshot using the same rules as live Global Search. */
+export function validateGlobalConfig(snapshot:MadaConfigSnapshot,setLogging:(enabled:boolean)=>void=()=>undefined):GlobalConfig {
   const get = (key:string): string => snapshot.getString('Search.Global.'+key).trim();
   const bool = (key:string): boolean => { const value=get(key).toLowerCase(); if(value !== 'true' && value !== 'false') throw new Error('Invalid Global Search configuration: '+key); return value === 'true'; };
   const enabled=bool('Enabled');
@@ -151,15 +166,7 @@ async function readGlobalConfig(client: SPHttpClient, web: string, setLogging:(e
   }
   if(!repositories.length || (category!=='ALL' && !repositories.some(r=>r.code===category))) throw new Error('No valid default repository.');
   repositories.sort((a,b)=>a.displayOrder-b.displayOrder || a.code.localeCompare(b.code));
-  const libraries=repositories.filter(r=>r.repositoryType==='DocumentLibrary' || r.resultType==='ListItem');
-  const roots=await Promise.all(libraries.map(async r=>{ try { return await libraryUrl(client,web,r.listId); } catch { return undefined; } }));
-  libraries.forEach((r,i)=>{r.documentRoot=roots[i];});
-  const applicationRepositories=repositories.filter(r=>r.resultType!=='Letter' && r.navigation.mode==='ApplicationRecord');
-  const applicationUrls=await Promise.all(applicationRepositories.map(async r=>{try {const ref=r.navigation.urlConfig!;const value=(await config.load(ref.application,[ref.key])).getString(ref.key).trim();if(!value || Array.from(value).some(ch=>ch.charCodeAt(0)<=32 || ch==='\\') || value.startsWith('//'))return undefined;const target=new URL(value,web.replace(/\/$/,'')+'/');const base=new URL(web);if(target.protocol==='https:' && target.origin===base.origin && !target.username && !target.password && target.pathname.startsWith(base.pathname.replace(/\/$/,'')+'/')){target.hash='';return target.href;}}catch{/* A missing or unsafe destination leaves search results without links. */}return undefined;}));
-  applicationRepositories.forEach((r,i)=>{r.applicationUrl=applicationUrls[i];});
-  let letterUrl: string | undefined;
-  if(repositories.some(r=>r.resultType==='Letter')) try { const value=(await config.load('LETTER',['Letter.Landingpage.Url'])).getString('Letter.Landingpage.Url').trim(); if(!value || Array.from(value).some(ch=>ch.charCodeAt(0)<=32 || ch==='\\') || value.startsWith('//')) throw new Error('Invalid letter URL.'); const u=new URL(value,web.replace(/\/$/,'')+'/'); const base=new URL(web); if(u.protocol==='https:' && u.origin===base.origin && !u.username && !u.password && u.pathname.startsWith(base.pathname.replace(/\/$/,'')+'/')) { u.hash=''; letterUrl=u.href; } } catch { /* Search remains available without a navigation link. */ }
-  return {enabled,logging,pageSize,trim,category,sort:rawSort,repositories,letterUrl};
+  return {enabled,logging,pageSize,trim,category,sort:rawSort,repositories};
 }
 
 /** Preserve a Date Only value's indexed calendar date without applying a browser-timezone shift. Invalid or unsupported values are omitted. */
