@@ -10,6 +10,14 @@
         }
       ]
     },
+    "search-admin-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/searchAdmin/SearchAdminWebPart.js",
+          "manifest": "./src/webparts/searchAdmin/SearchAdminWebPart.manifest.json"
+        }
+      ]
+    },
     "communication-search-web-part": {
       "components": [
         {

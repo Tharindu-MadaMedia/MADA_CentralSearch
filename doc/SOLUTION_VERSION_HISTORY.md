@@ -1,5 +1,20 @@
 # CentralSearch version history and release rules
 
+## Production package 1.3.0.0
+
+- 2026-12-08: built the complete current solution including Search Configuration, Communication Search, Global Search and the D12 Investor refiner correction, from DEV source 1.0.0.9 with MADA_Common 2.2.0. Production package `releases/production/1.3.0.0/mada-central-search.sppkg` SHA-256 `052297d3de1670ab80683078f5909459364fd0488206d24968b559eff2704048`. Solution and feature version 1.3.0.0, identities and three web-part components were inspected; archive validation passed. DEV configuration and canonical package restored to 1.0.0.9.
+- 148 application tests, package-validation fixtures, TypeScript, ESLint, production-mode build and package postflight passed. Heft Jest discovered zero suites. The owner accepted the existing installation for this release, without formal IT approval or full independent dependency audit. The owner confirmed separate DEV and PROD catalogs and the canonical filename for both.
+- Both historical stylesheet archive audits still fail byte-level verification; the owner exceptionally accepted the documented line-ending discrepancies for production preparation. No historical archive was changed. The new separately hosted stylesheet archive has SHA-256 `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305`; compare to live production before any manual upload.
+- Not deployed. DEV acceptance of Search Admin and live security, permissions, audit, concurrency, recovery, accessibility and production smoke tests remain pending. See archived release notes.
+
+## Local DEV build 1.0.0.9
+
+- 2026-12-07 09:39 +04:00: application 0.0.1 unchanged; solution and feature 1.0.0.8 to 1.0.0.9; MADA_Common 2.2.0. Includes Search Configuration web part and the previously unbuilt D12 Investor refiner correction. No deployment or DEV acceptance is asserted.
+- Canonical `sharepoint/solution/mada-central-search.sppkg` and local archive `artifacts/local-builds/1.0.0.9/mada-central-search.sppkg`: 117,554 bytes, SHA-256 `8d7b0ef039091ec7ce5d29e3051f12396fc01a0d3779bcd377493b0123c6aba9`. Internal solution and feature versions/identities and all three web-part identities were inspected; canonical name unchanged.
+- 147 application tests, package validation fixtures, TypeScript, ESLint, guarded production-mode bundling and postflight passed. Heft Jest discovered zero suites; application tests ran separately. Sandbox Sass spawn EPERM was resolved by authorized outside-sandbox execution. The Common 2.2.0 archive matched lockfile integrity; this is not a full dependency audit or formal IT approval.
+- The historical production 1.1.0.0 and 1.2.0.0 stylesheet audits still fail on the previously documented byte hashes; normalized content and exact recorded exception hashes match. The existing Phase 03 DEV-only exception applies; production archive integrity remains unresolved. No archive was altered.
+- No stylesheet changes are included; ensure existing DEV SiteAssets theme and Search stylesheet are present. Verify administrator group and list permissions, direct REST denial, unique ConfigKey behavior, audit delivery, partial-write recovery, navigation, restricted-user access, D12 counts and full repository onboarding in DEV. Changes to separate repository records are not atomic; coordinate concurrent administrators.
+
 ## Local DEV build 1.0.0.8
 
 - 2026-12-01: the owner confirms this build was deployed to DEV and all 25 advanced keyword and existing-functionality acceptance tests passed, including the original Road Works slash/ampersand reference. This is owner-confirmed; deployed package checksum and individual test artifacts were not independently captured. GR-22 accepted in DEV; GR-17 list/library onboarding and production acceptance remain pending.

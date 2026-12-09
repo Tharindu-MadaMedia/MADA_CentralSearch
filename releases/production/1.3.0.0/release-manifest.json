@@ -1,0 +1,16 @@
+{
+  "packageFileName": "mada-central-search.sppkg",
+  "productionVersion": "1.3.0.0",
+  "packageSha256": "052297d3de1670ab80683078f5909459364fd0488206d24968b559eff2704048",
+  "artifactLocation": "releases/production/1.3.0.0/mada-central-search.sppkg",
+  "stylesheet": "mada-search.css",
+  "stylesheetSha256": "ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305",
+  "developmentVersion": "1.0.0.9",
+  "applicationVersion": "0.0.1",
+  "madaCommon": "2.2.0",
+  "sourceHead": "bf03197d77420de0b478dd9afe2e0efa75571d42",
+  "source": "Working tree includes uncommitted changes; see source-sha256.json and git-status.txt.",
+  "deployment": "Not deployed",
+  "dependencyException": "Owner accepted existing installation for 1.3.0.0; no full independent dependency audit or IT approval.",
+  "validation": "148 application tests, package fixture, TypeScript, ESLint and guarded build passed; Heft Jest found zero suites."
+}
