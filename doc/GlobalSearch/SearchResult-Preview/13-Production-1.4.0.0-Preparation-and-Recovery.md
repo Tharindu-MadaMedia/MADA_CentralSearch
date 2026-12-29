@@ -1,0 +1,32 @@
+# Production 1.4.0.0 preparation and handover
+
+**Built, not deployed:** After the owner closed the CSS content concern and directed production packaging, 1.4.0.0 was generated and archived on 10 December 2026. Package SHA-256 `00d5ca66327f3e0266de400d0cd7ee8c523aa8c07083d6b973167c31823d9efe`; archive validation passed. The earlier blocked assessment below remains as historical evidence; the two historical stylesheet audits remain failed. See [owner direction](14-Production-1.4.0.0-Owner-Direction.md).
+
+**Owner decision, 10 December 2026:** The owner reports subsequent production deployments without observed breakage and has closed the CSS content concern. The CSS text matches after line-ending normalization; the historical byte-level checksum checks remain failed, and the release instructions still impose a separate immutable-archive gate. No archive or checksum was changed by this closure.
+
+10 December 2026. The owner reports that DEV 1.0.0.10 was deployed and accepted for GR-23 and GR-24, including Word, PowerPoint, PDF, snippets, All, regressions, counts, restricted users, Search POST/JSON and keyboard/touch. These are owner-reported live results; individual artifacts and an independent deployed-package hash were not supplied. The archived DEV package passes package identity validation, is 151810 bytes and has SHA-256 `36c4cda56c4acfd5777563c50a83338ba055276a97430375f9fc89912bd3bef9`. Prior production package 1.3.0.0 exists; 1.4.0.0 is only a proposed next version, not built or deployed.
+
+Current non-packaging production compilation generated three JavaScript bundles whose SHA-256 hashes match the corresponding accepted DEV archive entries. This provides evidence for the compiled client assets, not a complete historical source or dependency-tree provenance audit; no source snapshot was recorded in the DEV archive. Installed Common 2.6.0 is the sole version found; its archive matches lockfile SHA-512 and the preview resolver is exported at runtime. The full Node suite passed 162 tests; Heft production compilation passed TypeScript, lint and webpack, while its Jest phase discovered zero tests. These checks do not change the archive gate.
+
+## Mandatory historical archive gate
+
+Both `releases/production/1.1.0.0/mada-search.css` and `releases/production/1.2.0.0/mada-search.css` have observed SHA-256 `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305`; their existing manifests and checksum files require `89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e`. Both strict validators fail. The DEV-only exception was consumed and does not apply to production.
+
+The owner-supplied candidate `SiteAssets/ProdFile/mada-search.css` and a temporary copy independently hash to the recorded expected value and are 5953 bytes. The current observed files are 6009 bytes. Copies of both observed archive files and the recovered candidate were preserved under `artifacts/integrity-investigations/2026-12-10-production-1.4.0.0/`; hashes were checked. No production archive was modified and no checksum was rewritten. The hash match establishes a viable candidate, not independent provenance or the exact conversion event.
+
+Existing instructions require the release owner to approve an applicable immutable-archive recovery procedure before replacing historical files. The current production instruction expressly stops if restoration is not permitted under an existing approved procedure. Obtain that procedure and organizational authorization; if allowed, retain the evidence copies, restore exact candidate bytes under the approved procedure, verify both archived hashes against unchanged historical records, and rerun strict archive validation. Alternatively, a separately authorized production-specific exception would need to identify both exact paths and hashes, scope, expiry, owner and any mandatory IT/security approval; it must not claim historical audits passed. This document does not approve either action.
+
+## Production handover, pending release gates
+
+Back up actual Investor-Documents JSON. Insert the following independent optional properties into the existing repository object, preserving all its other fields. Defaults in current source support the minimal form; no production GUID or live value is assumed.
+
+```json
+"contentPreview": { "enabled": true },
+"documentPreview": { "enabled": true }
+```
+
+Explicit equivalents: `contentPreview` may specify `maxLength: 300`, `maxLines: 3`, `highlightKeywords: true`; `documentPreview` may specify `trigger: "hover"`, `hoverDelayMs: 700`, `width: 420`, `height: 480` and `supportedFileTypes: ["docx", "pptx", "pdf"]`. Repository configuration is not changed by this preparation.
+
+After all release gates, the owner should back up repository JSON, verify the rollback artifact and App Catalog scope/name, upload and deploy the verified package, upgrade where required, verify existing Global and standalone Communication Search, then enable the two properties for the intended repository. Refresh and test initialization, repository tabs, Communication, Letter and Road Works search, Investor filters and counts, sorting/paging, document search, snippets and highlights in selected and All results, DOCX/PPTX/PDF preview, Open Document, dismissal, restricted-user behavior, logs and browser errors. Record actual deployment and acceptance separately. The rollback package 1.3.0.0 passes the archive validator and has SHA-256 `052297d3de1670ab80683078f5909459364fd0488206d24968b559eff2704048`; whether that version is actually deployed is unknown.
+
+For configuration rollback, restore the backed-up JSON or set both `enabled` values to false while preserving other properties. For application rollback, retain the verified `releases/production/1.3.0.0/mada-central-search.sppkg` as the prior package; its actual deployed status is unknown. Microsoft describes App Catalog updates and versioned assets in [SPFx enterprise guidance](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/enterprise-guidance), and ALM upgrade operations target a newer version in [ALM API documentation](https://learn.microsoft.com/en-us/sharepoint/dev/apis/alm-api-for-spfx-add-ins). These sources do not establish that uploading 1.3.0.0 downgrades an installed 1.4.0.0 application. The administrator must verify a supported rollback procedure and version strategy in the actual catalog before deployment; do not uninstall to bypass a naming conflict.

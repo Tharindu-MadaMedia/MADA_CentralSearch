@@ -1,5 +1,24 @@
 # CentralSearch version history and release rules
 
+## Production package 1.4.0.0
+
+- On 10 December 2026 the owner reported that the release looks good in production. Deployed-package checksum, deployment timestamp and individual test results were not provided; no independent verification or complete test acceptance is claimed.
+
+- 2026-12-10: generated from owner-accepted DEV 1.0.0.10 source with MADA_Common 2.6.0. Includes GR-23 snippets and GR-24 native preview. The owner reports it looks good in production; detailed acceptance evidence remains unrecorded.
+- Archive `releases/production/1.4.0.0/mada-central-search.sppkg`: 151806 bytes, SHA-256 `00d5ca66327f3e0266de400d0cd7ee8c523aa8c07083d6b973167c31823d9efe`; solution and feature versions 1.4.0.0, product/feature IDs and three components inspected. All three packaged client bundles match DEV 1.0.0.10. Archive and stylesheet SHA-256 validated; archived stylesheet is `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305` and is owner-uploaded separately.
+- 162 Node tests, TypeScript, ESLint, production webpack, package preflight and postflight passed; Heft Jest found zero tests. Common 2.6.0 archive matches lockfile integrity. The owner reports IT approval of the reproducible installation, without a separate reference or full independent dependency audit. Local DEV configuration and canonical package restored to 1.0.0.10 after archival.
+- Historical 1.1.0.0 and 1.2.0.0 stylesheet audits remain failed; the owner closed the content concern and directed this production build to proceed as documented in [owner direction](GlobalSearch/SearchResult-Preview/14-Production-1.4.0.0-Owner-Direction.md). No historical archive or checksum was altered; this record does not claim the historical audits passed. Confirm organizational requirements before deployment.
+
+## Local DEV build 1.0.0.10
+
+- Owner reports DEV deployment and acceptance on 10 December 2026 for GR-23 and GR-24, including viewer formats, snippets, search regression, permission trimming, POST/JSON and keyboard/touch interaction. Individual test artifacts and an independent deployed-package checksum were not supplied. Production deployment and acceptance remain unconfirmed.
+
+- 2026-12-10 10:24 +04:00: solution and feature advanced from 1.0.0.9 to 1.0.0.10; npm version 0.0.1; owner-installed MADA_Common 2.6.0. Includes GR-23 configurable safe snippets and GR-24 current-web authenticated native document preview. No deployment or DEV acceptance is claimed.
+- Canonical `sharepoint/solution/mada-central-search.sppkg` and archived `artifacts/local-builds/1.0.0.10/mada-central-search.sppkg`: 151810 bytes, SHA-256 `36c4cda56c4acfd5777563c50a83338ba055276a97430375f9fc89912bd3bef9`. Internal solution and feature version and IDs and three component identities inspected. Archive manifest and checksum validated.
+- 162 Node tests passed; TypeScript, ESLint, production webpack, preflight, build wrapper and postflight passed. Heft Jest discovered zero tests. Sandbox Sass spawn EPERM required the approved outside-sandbox build. Common archive matches lockfile SHA-512; `npm ls --all` succeeded. The owner confirmed IT approval of a reproducible clean installation; no separate approval artifact was supplied and a full independent dependency integrity audit was not performed.
+- The two historical stylesheet audits remain failed with expected `89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e` and observed `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305`; the owner-authorized one-build DEV exception is [recorded here](GlobalSearch/SearchResult-Preview/11-DEV-Archive-Exception-1.0.0.10.md). It is consumed by this successful build. Historical archives were not modified.
+- SiteAssets are separately owner-managed; current `mada-search.css` SHA-256 is `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305`. Compare all required assets in DEV before upload. See [configuration and acceptance](GlobalSearch/SearchResult-Preview/08-Configuration-and-DEV-Acceptance.md) for remaining SPFx, restricted-user, browser and search checks.
+
 ## Production package 1.3.0.0
 
 - 2026-12-08: built the complete current solution including Search Configuration, Communication Search, Global Search and the D12 Investor refiner correction, from DEV source 1.0.0.9 with MADA_Common 2.2.0. Production package `releases/production/1.3.0.0/mada-central-search.sppkg` SHA-256 `052297d3de1670ab80683078f5909459364fd0488206d24968b559eff2704048`. Solution and feature version 1.3.0.0, identities and three web-part components were inspected; archive validation passed. DEV configuration and canonical package restored to 1.0.0.9.
@@ -106,3 +125,6 @@ A package preflight and postflight wrapper is available through node scripts/bui
 ## Local build 1.0.0.2
 
 2026-11-27 23:23:47 +04:00: solution and feature versions advanced from 1.0.0.1 to 1.0.0.2; application npm version remains 0.0.1 and mada-common 1.6.0. The guarded build and post-package validation passed, with 28 application tests and package validation fixtures, TypeScript and ESLint passing separately. Heft Jest found zero tests. Canonical package sharepoint/solution/mada-central-search.sppkg SHA-256: d351970e2b3cec26e9927388447379a418fab1dab7716dd94251f404bb49724b. This package contains the OData transport correction; deployment and live verification are pending.
+# Unbuilt source update — GR-23 / GR-24
+
+Owner-authorized source work uses manually installed MADA_Common 2.6.0 for optional summaries and current-web preview resolution. No solution version increment, package, deployment or live DEV acceptance is associated with this entry. See [preview handover](GlobalSearch/SearchResult-Preview/08-Configuration-and-DEV-Acceptance.md). Historical build and archive records below remain unchanged.

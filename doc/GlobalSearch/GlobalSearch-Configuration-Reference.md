@@ -1,5 +1,9 @@
 # Global Search configuration
 
+The owner reports DEV 1.0.0.10 acceptance on 10 December 2026. Production 1.4.0.0 has been built but not deployed; the two historical CSS archive audits remain failed. Investor-Documents configuration and deployment precautions are documented in the [production preparation record](SearchResult-Preview/13-Production-1.4.0.0-Preparation-and-Recovery.md).
+
+GR-23/GR-24 source uses Common 2.6.0 and adds optional per-repository content and document previews. The [configuration handover and DEV checklist](SearchResult-Preview/08-Configuration-and-DEV-Acceptance.md) documents defaults, migration, current-web identity checks and outstanding live acceptance. These source changes are not present in the historical packages described below.
+
 Local DEV build 1.0.0.8 uses MADA_Common 2.2.0 advanced keyword expressions: every validated repository retains native free text and its own optional `keywordSearchFields` aliases as OR alternatives, within the repository-specific scope and filters. Existing JSON requires no change. Aliases must be compatible queryable string properties; indexed behavior and the Road Works punctuation correction need live validation. See [advanced keyword DEV acceptance](Advanced-Keyword-DEV-Acceptance.md). DEV build 1.0.0.7 used Common 2.1.0 and does not contain this change.
 
 Phase 03 local DEV build 1.0.0.7 includes selectable investor counts and generic `ListItem` and `Document` repositories with native text, optional Investor mapping, configured display fields, same-site application navigation and approved text, choice, Boolean and date-range custom filters. The package is not deployed and live acceptance remains incomplete. See the [custom-filter contract](GlobalSearch-Phase03-Custom-Filter-Contract.md), [Road Works DEV plan](RoadWorks-DEV-Configuration-and-Validation.md) and [administration guide](GlobalSearch-Administration-Guide.html). Do not activate proposed configuration on earlier packages.

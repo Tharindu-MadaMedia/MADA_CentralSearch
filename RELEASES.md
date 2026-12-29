@@ -1,5 +1,9 @@
 # Production releases
 
+## 1.4.0.0 — 2026-12-10
+
+The owner reported on 10 December 2026 that the release looks good in production. This is an owner-reported deployment observation; deployed-package checksum and individual test results were not supplied. Owner-accepted DEV 1.0.0.10 source; MADA_Common 2.6.0; GR-23 and GR-24. Archive `releases/production/1.4.0.0/mada-central-search.sppkg`, SHA-256 `00d5ca66327f3e0266de400d0cd7ee8c523aa8c07083d6b973167c31823d9efe`. The two historical stylesheet audits remain failed; the owner directed this release to proceed after closing the CSS content concern. See [owner direction](doc/GlobalSearch/SearchResult-Preview/14-Production-1.4.0.0-Owner-Direction.md), archive notes and [deployment handover](doc/GlobalSearch/SearchResult-Preview/13-Production-1.4.0.0-Preparation-and-Recovery.md).
+
 ## 1.3.0.0 — 2026-12-08
 
 Production package generated, not deployed. Includes Search Configuration, Communication Search and Global Search; source DEV 1.0.0.9, MADA_Common 2.2.0. Package `releases/production/1.3.0.0/mada-central-search.sppkg`, SHA-256 `052297d3de1670ab80683078f5909459364fd0488206d24968b559eff2704048`. The owner accepted the existing installation for this release and the two documented historical stylesheet differences; neither constitutes IT approval or changes the failed historical audits. DEV and production acceptance remain outstanding. See archived release notes for deployment checks.

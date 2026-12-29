@@ -58,8 +58,12 @@ See the [Phase A readiness assessment](../../GlobalSearch/GlobalSearch-Phase03-P
 | 019 | GR-18 | HTML user and administration guide | CentralSearch | High | A/B | DEV built; acceptance pending | 1.0.0.7 | — | — |
 | 020 | GR-19 | Numeric range custom filters | CentralSearch; Common if approved | Medium | Future | Deferred | — | — | — |
 | 021 | GR-20 | Native indexed-refiner custom controls | CentralSearch; Common if needed | Medium | Future | Deferred | — | — | — |
-| 022 | GR-21 | Historical archive integrity and build validation improvements | CentralSearch | High | Independent | DEV exception approved; archive audit open | — | — | — |
+| 022 | GR-21 | Historical archive integrity and build validation improvements | CentralSearch | High | Independent | Owner closed CSS content concern; byte audit remains failed | — | — | — |
 | 023 | GR-22 | Advanced Keyword and General Wildcard Search | CentralSearch / MADA_Common | High | A | DEV accepted by owner; PROD pending | 1.0.0.8 | 1.0.0.8 | — |
+| 024 | GR-23 | Dynamic Document Content Snippets and Hit Highlighting | CentralSearch / MADA_Common | Medium | Future | Owner reports release looks good in production; detailed acceptance evidence not supplied | 1.0.0.10 | 1.0.0.10 | 1.4.0.0 |
+| 025 | GR-24 | Native Document Hover Preview | CentralSearch / MADA_Common | Medium | Future | Owner reports release looks good in production; detailed acceptance evidence not supplied | 1.0.0.10 | 1.0.0.10 | 1.4.0.0 |
+
+GR-23 / GR-24: owner-reported DEV Atom XML confirmed individual and bulk (5/5) list-item File expansion; the owner subsequently confirmed deployed DEV 1.0.0.10 acceptance, including JSON, interaction and restricted-user scenarios. These reports were not independently verified. Production 1.4.0.0 was built following owner direction; historical CSS audits remain failed and production deployment is pending. See [handover](../../GlobalSearch/SearchResult-Preview/08-Configuration-and-DEV-Acceptance.md) and [production preparation](../../GlobalSearch/SearchResult-Preview/13-Production-1.4.0.0-Preparation-and-Recovery.md).
 
 GR-19 requires a supported numeric-range capability; the installed Common 2.1.0 API does not provide one. GR-20 requires a reviewed refinement-token and count design. Neither is authorization to modify Common or bypass structured queries.
 
@@ -358,4 +362,4 @@ Read this tracker before work on the next iteration. Reconcile actual source, re
 
 ## 10. Release exit gate
 
-Before declaring the framework complete, reconcile all 19 permanent tracker rows, record accepted DEV and actual final PROD build numbers for delivered features, and link test and deployment evidence. GR-17 is mandatory for claiming configuration-only onboarding. GR-18 guide review and version alignment are mandatory release gates. Any deferred feature (including GS-02) requires an explicit documented release exception; do not mark it closed. Verify stable package filename, rollback archive, configuration compatibility, security and diagnostics. No implementation, schema changes or deployment are authorized merely by this document.
+Before declaring the framework complete, reconcile all permanent tracker rows, record accepted DEV and actual final PROD build numbers for delivered features, and link test and deployment evidence. GR-17 is mandatory for claiming configuration-only onboarding. GR-18 guide review and version alignment are mandatory release gates. Any deferred feature (including GS-02) requires an explicit documented release exception; do not mark it closed. Verify stable package filename, rollback archive, configuration compatibility, security and diagnostics. No implementation, schema changes or deployment are authorized merely by this document.

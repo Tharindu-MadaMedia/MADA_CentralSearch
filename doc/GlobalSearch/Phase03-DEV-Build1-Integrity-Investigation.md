@@ -1,5 +1,17 @@
 # Phase 03 DEV build 1 — pre-build integrity investigation
 
+## Owner closure of CSS content concern — 10 December 2026
+
+The owner reports subsequent production deployments without observed breakage and directs closure of the CSS content concern. The recovered original and archive copies contain the same CSS after line-ending normalization; the owner considers the observed line-ending difference no functional CSS issue. The deployment history was not independently verified here. This closes the content concern by owner decision; it does not change the historical bytes or checksums, and the strict archive validators still fail. The existing immutable-archive release gate is separate and remains applicable unless explicitly amended or a governed recovery is approved.
+
+## Production 1.4.0.0 preparation — 10 December 2026
+
+Both historical stylesheet audits still fail with the recorded and observed hashes below. The owner-supplied `SiteAssets/ProdFile/mada-search.css` and a temporary copy were independently hashed at the recorded `89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e`; both observed archive files were preserved as separate evidence along with the matching candidate in `artifacts/integrity-investigations/2026-12-10-production-1.4.0.0/`. No archived file or checksum was changed. The production request authorizes restoration only if an existing approved immutable-archive procedure permits it; the previously documented proposed recovery expressly requires separate procedure approval. Production packaging is stopped pending that authorization or a separately governed production-specific decision. See [preparation record](SearchResult-Preview/13-Production-1.4.0.0-Preparation-and-Recovery.md).
+
+## Separate GR-23 / GR-24 DEV authorization, 10 December 2026
+
+The owner authorized a new one-build exception, separately from the expired Phase 03 exception, for the same two unchanged archived CSS discrepancies. See [the candidate exception and conditions](SearchResult-Preview/11-DEV-Archive-Exception-1.0.0.10.md). The independent IT-approved reproducible installation gate remains unresolved; no new package was generated. Historical files and checksums remain unchanged.
+
 ## Owner direction, 2026-12-08
 
 The owner confirmed the previously investigated line-ending differences and directed that these two known stylesheet discrepancies no longer block production preparation as an exceptional approval. This direction concerns only the documented 1.1.0.0 and 1.2.0.0 stylesheet differences; it does not establish the original checkout bytes, change the recorded checksums, or waive other integrity checks. The immutable archive files and failed byte-level audit results remain unchanged. Any changed or additional discrepancy requires separate investigation. Applicable organizational security requirements remain in force.

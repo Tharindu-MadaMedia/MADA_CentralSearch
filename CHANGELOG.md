@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.0.0 — 2026-12-10 production package
+
+- Owner reports that the release looks good in production. Individual production test results and a deployed-package checksum were not supplied.
+
+- Includes owner-accepted DEV 1.0.0.10: GR-23 content snippets and GR-24 native document preview with MADA_Common 2.6.0. Detailed production acceptance evidence remains unrecorded.
+
+## 1.0.0.10 — 2026-12-10 local DEV build
+
+- Owner confirms DEV deployment and acceptance on 10 December 2026 for GR-23 and GR-24, including previews, snippets, regression, restricted-user and interaction checks. No independent test artifacts or deployed-package hash were supplied.
+
+- GR-23: repository-configured snippets, mixed-repository summary handling, safe highlighting and count/refiner optimization while preserving Communication compatibility.
+- GR-24: authenticated current-web document identity checks and on-demand native DOCX, PPTX and PDF preview using MADA_Common 2.6.0. Live DEV acceptance and deployment remain pending.
+
+## GR-23 / GR-24 source validation notes
+
+- Added configurable snippets and current-web on-demand document previews using owner-installed MADA_Common 2.6.0. DEV deployment and live acceptance remain outstanding. See the [configuration and acceptance handover](doc/GlobalSearch/SearchResult-Preview/08-Configuration-and-DEV-Acceptance.md).
+- Owner-reported DEV Atom XML now confirms individual and bulk list-item File expansion for all five test files; deployed SPFx JSON and restricted-user acceptance remain open. Historical archive discrepancies remain a release gate.
+
 ## 1.3.0.0 — 2026-12-08 production package
 
 - Includes the full current solution: Communication Search, Global Search and the Search Configuration web part, plus the D12 Investor refiner correction. Live DEV acceptance of build 1.0.0.9, production deployment and security, permissions, accessibility and recovery validation remain pending.

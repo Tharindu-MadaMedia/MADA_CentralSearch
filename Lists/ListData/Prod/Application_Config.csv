@@ -1,0 +1,236 @@
+﻿"Title","ConfigKey","ConfigValue","Description"
+"LETTER","ResponsibleRMGroupName","ComOpsTeam","SharePoint group supplying eligible Responsible RMs for selection."
+"LETTER","RMAssignerGroupName","Com Ops Managers","SharePoint group whose managers can assign RMs and configure approval levels."
+"LETTER","DefaultAssignmentManagerEmail","salim.khoussa@madamedia.com","Manager who receives requests created by non-managers for RM assignment."
+"LETTER","AllowedUploadExtensions",".pdf,.docx,.xls,.xlsx,.msg","Comma-separated permitted file extensions, including the leading dot."
+"LETTER","MaxUploadFileSizeMB","15","Maximum size of each uploaded file in MB."
+"LETTER","MaxUploadFileCount","5","Maximum number of files allowed per registration."
+"LETTER","RequireRegistrationDocument","TRUE","True requires at least one document during registration; False allows none."
+"LETTER","InvestorRequestNumberPrefix","INV-LR","Prefix used when generating request numbers for Investor letters."
+"LETTER","InitiativeRequestNumberPrefix","INI-LR","Prefix used when generating request numbers for Initiative letters"
+"LETTER","ApprovalLevel1ApproverEmail","salim.khoussa@madamedia.com","Primary Level 1 approver, captured when the request is created. Must be a configured manager."
+"LETTER","ApprovalLevel2ApproverEmail","Mohammed.Almazrooei@madamedia.com","Primary Level 2 approver, captured when the request is created. Used for two- or three-level approval."
+"LETTER","ApprovalLevel3ApproverEmail","ibrahim.abujarad@madamedia.com","Primary Level 3 approver, captured when the request is created. Used for three-level approval."
+"LETTER","ApprovalLevel1DelegateEmail","sadat.nalakath@madamedia.com","Optional Level 1 alternate who receives approval only after explicit delegation."
+"LETTER","ApprovalLevel2DelegateEmail","salim.khoussa@madamedia.com","Optional Level 2 alternate who receives approval only after explicit delegation."
+"LETTER","ApprovalLevel3DelegateEmail","salim.khoussa@madamedia.com","Optional Level 3 alternate who receives approval only after explicit delegation."
+"LETTER","AllowRMApprovalDelegates","Yes","Yes permits delegates from the manager or RM group; No permits managers only. Missing defaults to No.
+"
+"LETTER","ApprovedWordTemplatePath","https://mmediadxb.sharepoint.com/sites/ComOps/SiteAssets/Document-Templates/Mada-Letter-Template/Letterhead1.docx","Word Template File Path to refer word Template to generate the Response finally "
+"LETTER","ResponsePreviewTemplatePath","https://mmediadxb.sharepoint.com/sites/ComOps/SiteAssets/Images/Mada-Letter-Template.png","Image reference URL for Preview Generation for each response. "
+"WORKDASH","LetterManagement.PageUrl","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Letter-Management-Home.aspx?letterId=","Redirect URL for specific letter management Request Page"
+"COMMON","MyWorkDashboardUrl","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Work-Dashboard.aspx","My All-Pending Activities Dashboard"
+"WORKDASH","WorkDashboard.ManagerGroupName","Com Ops Managers","Manager Group Name, here we are maintaining same group name separately, later we can use different groups for different applications. if required "
+"COMMON","COMMON.RAGValue.Red","0","Red when the adjusted due date is today or overdue"
+"COMMON","COMMON.RAGValue.Amber","3","Amber when the adjusted due date is 1–3 days away"
+"COMMON","COMMON.RAGValue.Green","4","Green when the adjusted due date is at least 4 days away"
+"COMMON","COMMON.RAGValue.BufferDays","2","Bring the effective deadline forward by 2 calendar days"
+"LETTER","LETTER.AdminEmail","salim.khoussa@madamedia.com","Administrator Email to complete the Workflow Activity"
+"COMMON","Common.Visual.Red","#D13438","Color Code for Read"
+"COMMON","Common.Visual.Amber","#FFB900","Color code For Amber"
+"COMMON","Common.Visual.Green","#107C10","Color Code for Green"
+"COMMON","Common.Visual.Blue","#005A9E","Color code for Blue"
+"COMMON","Common.Visual.None","#808080","Color Code for None"
+"LETTER","LETTER.ADMINGroupName","ComOps Admins","Group who can move the Administrator related status"
+"LEAVEPLAN","Leave.Plan.Url","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Leave-Plan.aspx","Leave Plan URL where Leave plan web part hosted"
+"LETTER","RTARequestNumberPrefix","RTA-LR","RTA Related Letter"
+"LETTER","DMRequestNumberPrefix","DM-LR","Dubai Municipality Related Letter"
+"APPHUB","Hub.Landingpage.Url","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/MADA-Application-Hub.aspx","Application Hub Landing Page URL"
+"LETTER","Letter.Landingpage.Url","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Letter-Management-Home.aspx",
+"SEARCH","Search.Enabled","True",
+"SEARCH","Search.LogEnabled","True",
+"SEARCH","Search.PageSize","20",
+"SEARCH","Search.TrimDuplicates","False",
+"SEARCH","Search.Communication.Enabled","True",
+"SEARCH","Search.Communication.LibraryId","e44bb26f-2804-4322-8bbe-6738cba606a0",
+"SEARCH","Search.Communication.DefaultSort","newest",
+"SEARCH","Search.ManagedProperties.InvestorLookup","MadaInvestorLookup",
+"SEARCH","Search.ManagedProperties.EmailSubject","MadaEmailSubject",
+"SEARCH","Search.ManagedProperties.FromAddress","MadaFromAddress",
+"SEARCH","Search.ManagedProperties.ToAddress","MadaToAddress",
+"SEARCH","Search.ManagedProperties.Direction","MadaCommunicationDirection",
+"SEARCH","Search.ManagedProperties.CommunicationType","MadaCommunicationType",
+"SEARCH","Search.ManagedProperties.EmailDate","MadaEmailDate",
+"COMMON","Common.Search.CommunicationUrl","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Communication-Search.aspx",
+"SEARCH","Search.Global.Enabled","True","Enables or disables Global Search independently."
+"SEARCH","Search.Global.LogEnabled","True","Enables Global Search diagnostic logging."
+"SEARCH","Search.Global.PageSize","20","Number of search results per page."
+"SEARCH","Search.Global.TrimDuplicates","False","Controls native search duplicate trimming."
+"SEARCH","Search.Global.DefaultCategory","ALL","Default Global Search repository category."
+"SEARCH","Search.Global.DefaultSort","Relevance","Default Global Search sorting."
+"SEARCH","Search.Global.RepositoryCodes","COMMUNICATION,LETTER,INVESTORDOCUMENTS","Registered Global Search repository codes."
+"SEARCH","Search.Global.Repository.COMMUNICATION","{
+  ""schemaVersion"": 1,
+  ""code"": ""COMMUNICATION"",
+  ""enabled"": true,
+  ""displayName"": ""Communications"",
+  ""displayOrder"": 10,
+  ""icon"": ""Mail"",
+  ""repositoryType"": ""DocumentLibrary"",
+  ""listId"": ""e44bb26f-2804-4322-8bbe-6738cba606a0"",
+  ""resultType"": ""Communication"",
+  ""managedProperties"": {
+    ""subject"": ""MadaEmailSubject"",
+    ""investor"": ""MadaInvestorLookup"",
+    ""businessDate"": ""MadaEmailDate"",
+    ""sender"": ""MadaFromAddress"",
+    ""recipient"": ""MadaToAddress"",
+    ""direction"": ""MadaCommunicationDirection"",
+    ""communicationType"": ""MadaCommunicationType""
+  },
+  ""filters"": [
+    ""investor"",
+    ""businessDate"",
+    ""sender"",
+    ""recipient"",
+    ""direction"",
+    ""communicationType""
+  ],
+  ""navigation"": {
+    ""mode"": ""DocumentPath""
+  },
+  ""keywordSearchFields"": [
+    ""investor"",
+    ""subject""
+  ]
+}",
+"SEARCH","Search.Global.Repository.LETTER","{
+  ""schemaVersion"": 1,
+  ""code"": ""LETTER"",
+  ""enabled"": true,
+  ""displayName"": ""Letters"",
+  ""displayOrder"": 20,
+  ""icon"": ""Document"",
+  ""repositoryType"": ""List"",
+  ""listId"": ""1d77d041-7588-4d33-968b-39efb7f24a42"",
+  ""resultType"": ""Letter"",
+  ""managedProperties"": {
+    ""subject"": ""MadaEmailSubject"",
+    ""investor"": ""MadaInvestorLookup"",
+    ""recordGuid"": ""MadaRequestGUID"",
+    ""referenceNumber"": ""MadaLetterRequestNumber"",
+    ""status"": ""MadaLetterStatus"",
+    ""activityStatus"": ""MadaLetterActivityStatus"",
+    ""assignee"": ""MadaLetterCurrentAssignee"",
+    ""responsibleRM"": ""MadaLetterResponsibleRM"",
+    ""businessDate"": ""MadaLetterReceivedDate"",
+    ""dueDate"": ""MadaLetterDueDate"",
+    ""category"": ""MadaLetterRequestCategory"",
+    ""correspondenceGroup"": ""MadaCorrespondenceGroup"",
+    ""initiative"": ""MadaInitiative""
+  },
+  ""filters"": [
+    ""investor"",
+    ""businessDate"",
+    ""status"",
+    ""activityStatus"",
+    ""assignee"",
+    ""responsibleRM"",
+    ""category"",
+    ""dueDate""
+  ],
+  ""navigation"": {
+    ""mode"": ""ApplicationRecord"",
+    ""recordKey"": ""ListItemID"",
+    ""queryParameter"": ""letterId""
+  },
+  ""keywordSearchFields"": [
+    ""investor"",
+    ""subject"",
+    ""referenceNumber""
+  ]
+}",
+"COMMON","Common.Search.GlobalSearch.Url","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Global-Search.aspx","Global Search landing page URL"
+"COMMON","Common.RoadWorks.Home.Url","https://mmediadxb.sharepoint.com/sites/ComOps/SitePages/Road-Works.aspx",
+"ROADWORKS","RDWorks.ListName","Mada-Road-Works",
+"ROADWORKS","RDWorks.InvestorListName","Investor",
+"SEARCH","Search.Admin.Group","ComOps Owners","The exact name of the SharePoint group whose members may administer search"
+"SEARCH","Search.Global.Repository.INVESTORDOCUMENTS","{
+  ""schemaVersion"": 1,
+  ""code"": ""INVESTORDOCUMENTS"",
+  ""enabled"": true,
+  ""displayName"": ""Investor-Documents"",
+  ""displayOrder"": 40,
+  ""repositoryType"": ""DocumentLibrary"",
+  ""resultType"": ""Document"",
+  ""listId"": ""84ce294c-a6ae-45a1-b6ea-e97484fb78d2"",
+  ""managedProperties"": {
+    ""investor"": ""MadaInvestorLookup""
+  },
+  ""filters"": [""investor""],
+  ""navigation"": {
+    ""mode"": ""DocumentPath""
+  },
+  ""contentPreview"": {
+    ""enabled"": true
+  },
+  ""documentPreview"": {
+    ""enabled"": true
+  }
+}","Global Search configuration for Investor-Documents library"
+"APPHUB","HubLinks.ListName","Application-HubLinks","Application Hub Link Holder"
+"ACTION","Action.ActionTracker","Action-Tracker",
+"ACTION","Action.Activity","Action-Activity",
+"ACTION","Action.Workstream","Action-Workstream",
+"ACTION","Action.ManagerGroupName","Com Ops Action Managers","Manager Group for Action Tracker"
+"ACTION","Notification.Enabled","TRUE","Master notification enablement switch."
+"ACTION","Notification.TestMode","False","Enable notification test routing."
+"ACTION","Notification.TestEmail","wanasinghe.gunaratne@madamedia.com","Approved test notification recipient address."
+"ACTION","Notification.SubjectPrefix","[Action]","Subject prefix for development notifications."
+"ACTION","Notification.LogEnabled","TRUE","Enable notification diagnostic logging after verification."
+"ACTION","Notification.Action.Assign","TRUE","Enable initial assignment notifications."
+"ACTION","Notification.Action.Reassign","TRUE","Enable reassignment notifications."
+"ACTION","Notification.Action.Comment","TRUE","Enable comment notifications."
+"ACTION","Notification.Action.StartWork","FALSE","Enable start work notifications."
+"ACTION","Notification.Action.ProgressUpdate","TRUE","Enable progress update notifications."
+"ACTION","Notification.Action.Hold","TRUE","Enable action hold notifications."
+"ACTION","Notification.Action.Resume","TRUE","Enable action resume notifications."
+"ACTION","Notification.Action.Complete","TRUE","Enable action completion notifications."
+"ACTION","Notification.Action.ChangeDueDate","True","Enable due-date change notifications."
+"ACTION","Notification.Action.ChangePriority","True","Enable priority change notifications."
+"ACTION","Notification.Action.Cancel","TRUE","Enable action cancellation notifications."
+"ACTION","Notification.Action.Reopen","TRUE","Enable action reopening notifications."
+"ACTION","Action.ApproverGroupName","Com Ops Action Managers","SharePoint group responsible for reviewing action change requests. An approver must also belong to the ACTION manager group."
+"ACTION","Notification.Action.ChangeRequest","True","Enables email notifications to direct approver-group members when a change request is submitted. Keep disabled until DEV verification."
+"ACTION","Notification.Action.ChangeRequestDecision","TRUE","Enables an email notification to the requesting employee when a request is approved, rejected or marked obsolete. Keep disabled until DEV verification."
+"LETTER","Notification.Enabled","TRUE",
+"LETTER","Notification.TestMode","False",
+"LETTER","Notification.TestEmail","wanasinghe.gunaratne@madamedia.com","Test Mail during test"
+"LETTER","Notification.SubjectPrefix","[Letter]",
+"LETTER","Notification.LogEnabled","TRUE",
+"LETTER","Notification.Action.Register","TRUE",
+"LETTER","Notification.Action.AssignRm","TRUE",
+"LETTER","Notification.Action.AdminDispatchAssigned","TRUE",
+"LETTER","Notification.Action.ApprovalAssignRmWithApproval","TRUE",
+"LETTER","Notification.Action.BrowserApprovalAssigned","TRUE",
+"LETTER","Notification.Action.ApprovalSubmit","TRUE",
+"LETTER","Notification.Action.ApprovalApproveNext","TRUE",
+"LETTER","Notification.Action.ApprovalApproveFinal","TRUE",
+"LETTER","Notification.Action.ApprovalReturnRm","TRUE",
+"LETTER","Notification.Action.ApprovalReturnToSender","TRUE",
+"LETTER","Notification.Action.ApprovalSendBack","TRUE",
+"LETTER","Notification.Action.ApprovalConfigure","FALSE",
+"LETTER","Notification.Action.RequestInformation","TRUE",
+"LETTER","Notification.Action.ReturnInformation","TRUE",
+"LETTER","Notification.Action.PendingEngineering","FALSE",
+"LETTER","Notification.Action.PendingInvestor","FALSE",
+"LETTER","Notification.Action.PendingVendor","FALSE",
+"LETTER","Notification.Action.Resume","FALSE",
+"LETTER","Notification.Action.DispatchComplete","TRUE",
+"LETTER","Notification.Action.ProgressUpdate","FALSE",
+"LETTER","Notification.Action.ResponseDocumentPrepared","FALSE",
+"COMMON","Notification.Dispatcher.Enabled","TRUE",
+"COMMON","Notification.Dispatcher.ForceTestMode","False",
+"COMMON","Notification.Dispatcher.TestEmail","wanasinghe.gunaratne@madamedia.com",
+"COMMON","Notification.Dispatcher.LogEnabled","TRUE",
+"COMMON","COMMON.List.Investor","Investor",
+"COMMON","COMMON.List.Initiative","Initiative",
+"COMMON","Notification.QueueListName","Application-NotificationQueue","Centralized SharePoint list used to queue notifications from all MADA applications."
+"COMMON","Notification.TemplateListName","Application-NotificationTemplates","Centralized SharePoint list containing reusable notification templates for all MADA applications."
+"COMMON","Notification.DefaultTemplateKey","DEFAULT","Default notification template identifier used when an application-specific or event-specific template is not specified."
+"LETTER","Notification.Action.PendingDestination","False","Pending with None action related teams Engineering etc"
+"COMMON","Logging.Level","ERROR","Default logging level for all MADA applications"
+"LETTER","Logging.Level","INFO","Letter Management logging level during stabilization"
+"ACTION","Logging.Level","ERROR","Action Tracker logging level"
+"WORKDASH","Logging.Level","ERROR","Work Dashboard logging level"
+"COMMON","SuperUserGroupName","MADA Super Users","Users authorized to perform designated exceptional operational actions across MADA applications."

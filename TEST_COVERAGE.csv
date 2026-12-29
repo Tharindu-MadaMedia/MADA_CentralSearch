@@ -1,0 +1,7 @@
+﻿Solution,Application,FeatureID,TestType,TestCasesBuilt,TestCasesExecuted,TestCasesPassed,TestCasesFailed,TestCasesSkipped,LastTestDate,TestedBuildVersion,EvidenceReference
+MADA_CentralSearch,,,All,,162,162,,,2026-12-10,1.4.0.0,doc/SOLUTION_VERSION_HISTORY.md 1.4.0.0; Node tests only; package fixtures and manual tests excluded; distinct identities and current inventory not established
+MADA_CentralSearch,CommunicationSearch,MADA_CentralSearch-001,Unit,,,,,,,,tests/communication-search.test.cjs; tests/communication-ui.test.cjs; case mapping and latest outcomes not established
+MADA_CentralSearch,MadaCentralSearch,MADA_CentralSearch-002,Unit,,,,,,,,tests/global-search.test.cjs; tests/global-ui.test.cjs; case mapping and latest outcomes not established
+MADA_CentralSearch,SearchConfiguration,MADA_CentralSearch-003,Unit,,,,,,,,tests/search-admin-access.test.cjs; tests/search-admin-configuration.test.cjs; tests/search-admin-write.test.cjs; case mapping and latest outcomes not established
+MADA_CentralSearch,MadaCentralSearch,MADA_CentralSearch-002-008,Unit,,,,,,,,tests/global-search.test.cjs; tests/global-ui.test.cjs; individual case counts not established
+MADA_CentralSearch,MadaCentralSearch,MADA_CentralSearch-002-009,Unit,,,,,,,,tests/document-preview.test.cjs; individual case counts not established

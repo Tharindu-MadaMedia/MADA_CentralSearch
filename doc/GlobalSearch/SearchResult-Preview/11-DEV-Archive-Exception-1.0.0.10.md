@@ -1,0 +1,20 @@
+# Controlled DEV archive exception — candidate 1.0.0.10
+
+**Consumed:** The authorized DEV build completed on 10 December 2026. The exception expired upon that successful build and does not authorize another build. Package SHA-256: `36c4cda56c4acfd5777563c50a83338ba055276a97430375f9fc89912bd3bef9`. No production archive was altered.
+
+The application owner authorized a new, one-build DEV-only exception on 10 December 2026 in [instruction 10](10-MADA_CentralSearch%20%E2%80%94%20Controlled%20DEV%20Archive%20Exception%20and%20Combined%20GR-23%200GR-24%20Build.md), for the combined GR-23 / GR-24 validation build. The candidate is 1.0.0.10, derived from the successful local 1.0.0.9 baseline; no version has been changed and no new package built. This is a new authorization, not a renewal of the expired Phase 03 exception.
+
+| Historical immutable file | Recorded SHA-256 | Observed SHA-256 | Size |
+|---|---|---|---:|
+| `releases/production/1.1.0.0/mada-search.css` | `89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e` | `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305` | 6009 bytes |
+| `releases/production/1.2.0.0/mada-search.css` | `89ae67dace3a11585554ec31f5b89a134ffd1f879ab915605e466d7d4afb1c6e` | `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305` | 6009 bytes |
+
+Both observed hashes agree with the [previous investigation](../Phase03-DEV-Build1-Integrity-Investigation.md); both normalize to SHA-256 `91c576361e47ee9aea597cdcada4dd82d2ceaf6a25b8e9652ecb1faf16ae4d61`. These byte audits remain failed. The investigation records an owner-supplied original candidate matching the expected hash, but no candidate was located and independently rechecked during this attempt; restoration is separately authorized work. The exact conversion event and origin of the discrepancies are not independently established.
+
+This exception covers only the two unchanged listed discrepancies, for this one candidate DEV build, and expires at the earliest of completion, resolution, a new or changed discrepancy, next production preparation or owner withdrawal. It does not authorize historical archive edits, checksum changes, other failed checks, production packaging or deployment. The three historical package hashes matched recorded values, and the 1.3.0.0 archive validator passed. This does not claim a complete audit of every historical source file.
+
+The independent dependency-installation gate remains unresolved: AGENTS.md requires IT approval of a reproducible clean installation after the reported copied node_modules and endpoint quarantine. No such approval was found in the workspace. This exception does not waive that gate. No package, version increment or deployment occurred; the exception has not been consumed by a completed build.
+
+**Owner confirmation, 10 December 2026:** In response to the specific question whether IT approved a reproducible clean dependency installation for this build environment, the owner replied, “Yes. All Approved. proceed”. No separate approval document or reference was provided; this is owner-reported IT approval, not independent inspection of the approval or a full dependency integrity audit.
+
+Pre-build validation on 10 December: 162 Node tests passed; `npx heft test --production` passed TypeScript, ESLint and production webpack, with zero Jest tests discovered. `node scripts/package-validation.cjs pre` passed for version 1.0.0.9. The canonical and 1.0.0.9 archived packages both match the recorded SHA-256 `8d7b0ef039091ec7ce5d29e3051f12396fc01a0d3779bcd377493b0123c6aba9`. MADA_Common 2.6.0 is the only installed version, its archive matches lockfile SHA-512 and `npm ls --all` exited successfully; none of those checks establishes a full dependency integrity audit or IT approval. Current and 1.3.0.0 archived stylesheets match `ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305`. Recheck the candidate archive collision, all integrity conditions and required validations before any later build.

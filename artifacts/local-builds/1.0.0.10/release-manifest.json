@@ -1,0 +1,9 @@
+{
+  "package": "mada-central-search.sppkg",
+  "version": "1.0.0.10",
+  "sha256": "36c4cda56c4acfd5777563c50a83338ba055276a97430375f9fc89912bd3bef9",
+  "type": "local-dev",
+  "commonVersion": "2.6.0",
+  "deploymentStatus": "not deployed",
+  "archiveException": "doc/GlobalSearch/SearchResult-Preview/11-DEV-Archive-Exception-1.0.0.10.md"
+}

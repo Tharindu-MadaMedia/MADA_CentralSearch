@@ -1,0 +1,13 @@
+{
+  "productionVersion": "1.4.0.0",
+  "packageFileName": "mada-central-search.sppkg",
+  "packageSha256": "00d5ca66327f3e0266de400d0cd7ee8c523aa8c07083d6b973167c31823d9efe",
+  "artifactLocation": "releases/production/1.4.0.0/mada-central-search.sppkg",
+  "stylesheet": "mada-search.css",
+  "stylesheetSha256": "ffb3a578848241df2f7b01f1b8413b3d145219af2a602a0a35ee05fdaaa32305",
+  "developmentVersion": "1.0.0.10",
+  "commonVersion": "2.6.0",
+  "deployment": "not deployed",
+  "historicalAudit": "Two historical stylesheet audits remain failed; owner directed proceeding for 1.4.0.0",
+  "ownerDirection": "doc/GlobalSearch/SearchResult-Preview/14-Production-1.4.0.0-Owner-Direction.md"
+}
